@@ -5,6 +5,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { unstable_cache } from "next/cache";
 import { adminDb } from "../admin/server";
+import { isAdminConfigError } from "../admin/model";
 import { contentId, decodeContent } from "./codec";
 
 const cacheOptions = { revalidate: 3600, tags: ["learning-content"] };
@@ -29,8 +30,16 @@ const readChunk = unstable_cache(async (key: string, version: string, index: num
 // Only this adapter knows about Firestore. Callers use logical keys and plain JSON.
 export async function readContent<T>(key: string): Promise<T> {
   contentId(key);
-  if (usesEntities()) return await readEntityDataset(key) as T;
-  const provider = process.env.CONTENT_SOURCE ?? "local";
+  let provider = process.env.CONTENT_SOURCE ?? "local";
+  if (usesEntities()) {
+    try {
+      return await readEntityDataset(key) as T;
+    } catch (error) {
+      if (!isAdminConfigError(error)) throw error;
+      console.warn(`Firebase Admin is not configured; serving local content for ${key}`);
+      provider = "local";
+    }
+  }
   if (provider === "local") {
     const relative = key.startsWith("study/") ? `app/${key}.json` : `app/data/${key}.json`;
     return JSON.parse(await readFile(path.join(process.cwd(), relative), "utf8")) as T;

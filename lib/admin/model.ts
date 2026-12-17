@@ -5,6 +5,10 @@ export class AdminError extends Error {
   constructor(public status: number, message: string) { super(message); }
 }
 
+export function isAdminConfigError(error: unknown): error is AdminError {
+  return error instanceof AdminError && error.status === 503;
+}
+
 export function koreanDate(at = Date.now()) {
   return new Date(at + 9 * 3_600_000).toISOString().slice(0, 10);
 }

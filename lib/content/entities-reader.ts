@@ -4,6 +4,7 @@ import { exams } from "@/app/exam-registry";
 import { isFirestoreQuotaError, firestoreQuotaBackoffActive, rememberFirestoreQuota } from "./firestore-errors";
 import { readEntities, readEntity, usesEntities } from "./entities-store";
 import { examDocumentId, type EntityData, type EntityKind, type ExamCatalogEntry } from "./entities-model";
+import { isAdminConfigError } from "../admin/model";
 
 function localExamCatalog(): ExamCatalogEntry[] {
   return exams.map(exam => ({
@@ -25,6 +26,10 @@ export async function getExamCatalog(): Promise<ExamCatalogEntry[]> {
     }
     return [...result.values()].sort((a, b) => b.year - a.year || Number(b.id) - Number(a.id));
   } catch (error) {
+    if (isAdminConfigError(error)) {
+      console.warn("Firebase Admin is not configured; serving the local exam catalog");
+      return localExamCatalog();
+    }
     if (!isFirestoreQuotaError(error)) throw error;
     rememberFirestoreQuota();
     console.error("Firestore quota exceeded; serving local exam catalog");
