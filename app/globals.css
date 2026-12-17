@@ -6693,28 +6693,6 @@ button.exam-analysis-start {
     row-gap: 10px;
   }
 }
-/* PWA install/update actions */
-.pwa-actions {
-  position: fixed;
-  right: 16px;
-  bottom: 16px;
-  z-index: 80;
-  display: flex;
-  gap: 8px;
-}
-
-.pwa-actions button {
-  border: 1px solid #14365d;
-  border-radius: 4px;
-  background: #fff;
-  color: #14365d;
-  padding: 10px 14px;
-  box-shadow: 0 6px 20px rgb(18 52 91 / 12%);
-  font: inherit;
-  font-weight: 700;
-  cursor: pointer;
-}
-
 .exam-loading {
   min-height: 100vh;
   display: grid;

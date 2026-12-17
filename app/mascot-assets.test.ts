@@ -41,23 +41,6 @@ describe("mascot assets", () => {
     expect(mascotAssets).toHaveProperty("supportHero");
   });
 
-  it("publishes every installable-app icon declared by the web manifest", () => {
-    const manifest = JSON.parse(readFileSync(join(process.cwd(), "public/site.webmanifest"), "utf8")) as {
-      icons: Array<{ src: string }>;
-    };
-
-    for (const icon of manifest.icons) {
-      expect(existsSync(join(process.cwd(), "public", icon.src))).toBe(true);
-      expect(icon.src).toMatch(/android-chrome-(?:192x192|512x512)\.png$/);
-    }
-
-    const layout = readFileSync(join(process.cwd(), "app/layout.tsx"), "utf8");
-    expect(layout).toContain("/brand/apple-touch-icon.png");
-
-    const serviceWorker = readFileSync(join(process.cwd(), "public/sw.js"), "utf8");
-    for (const icon of manifest.icons) expect(serviceWorker).toContain(icon.src);
-  });
-
   it("publishes distinct mascot reactions for game feedback", () => {
     expect(mascotAssets).toHaveProperty("gameCelebration");
     expect(mascotAssets).toHaveProperty("gamePersonalBest");

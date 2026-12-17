@@ -5,7 +5,6 @@ import "driver.js/dist/driver.css";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 import { isImmersiveRoute } from "@/app/immersive-route";
-import { installGuideSeenEvent, installGuideStorageKey, installGuideSeenValue } from "@/app/install-app-guide";
 import {
   shadowingIntroSeenEvent,
   shadowingIntroStorageKey,
@@ -39,10 +38,6 @@ export function WelcomeTour() {
     let cancelled = false;
     let save = true;
 
-    const installGuideSeen = () =>
-      window.matchMedia("(display-mode: standalone)").matches ||
-      window.localStorage.getItem(installGuideStorageKey) === installGuideSeenValue;
-
     const startTour = () => {
       const shadowingIntroSeen = !shouldHoldHomePromptsForShadowingIntro(
         window.localStorage.getItem(shadowingIntroStorageKey),
@@ -50,11 +45,7 @@ export function WelcomeTour() {
       );
       if (
         cancelled
-        || !shouldStartWelcomeTour(
-          window.localStorage.getItem(welcomeTourStorageKey),
-          installGuideSeen(),
-          shadowingIntroSeen,
-        )
+        || !shouldStartWelcomeTour(window.localStorage.getItem(welcomeTourStorageKey), true, shadowingIntroSeen)
       ) return;
       stopWelcomeTour();
       const tour = driver({
@@ -69,15 +60,13 @@ export function WelcomeTour() {
       tour.drive();
     };
 
-    const timer = window.setTimeout(startTour, installGuideSeen() ? 450 : 900);
-    window.addEventListener(installGuideSeenEvent, startTour);
+    const timer = window.setTimeout(startTour, 450);
     window.addEventListener(shadowingIntroSeenEvent, startTour);
 
     return () => {
       cancelled = true;
       save = false;
       window.clearTimeout(timer);
-      window.removeEventListener(installGuideSeenEvent, startTour);
       window.removeEventListener(shadowingIntroSeenEvent, startTour);
     };
   }, [pathname]);

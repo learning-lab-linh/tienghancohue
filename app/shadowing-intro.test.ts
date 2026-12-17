@@ -53,7 +53,6 @@ describe("shadowing intro dialog", () => {
   it("mounts from the root layout and waits behind other first-visit prompts", () => {
     expect(projectFile("app/layout.tsx")).toContain("<ShadowingIntroPrompt />");
     expect(projectFile("components/shadowing-intro-prompt.tsx")).toContain("showModal");
-    expect(projectFile("components/pwa-install-prompt.tsx")).toContain("shouldHoldHomePromptsForShadowingIntro");
     expect(projectFile("components/welcome-tour.tsx")).toContain("shouldHoldHomePromptsForShadowingIntro");
     expect(projectFile("app/shadowing-intro-dialog.tsx")).toContain("href={shadowingIntroHref}");
   });

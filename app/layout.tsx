@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { PwaInstallPrompt } from "@/components/pwa-install-prompt";
-import { PwaRegister } from "@/components/pwa-register";
 import { ShadowingIntroPrompt } from "@/components/shadowing-intro-prompt";
 import { WelcomeTour } from "@/components/welcome-tour";
 import { SupportCenter } from "@/components/support-center";
@@ -28,7 +26,6 @@ export const metadata: Metadata = {
   creator: "Khánh Linh",
   keywords: defaultKeywords,
   category: "education",
-  manifest: "/site.webmanifest",
   icons: {
     icon: [
       { url: "/favicon.ico" },
@@ -76,9 +73,7 @@ export default function RootLayout({
         <div id="main-content" tabIndex={-1}>
           {children}
         </div>
-        <PwaRegister />
         <ShadowingIntroPrompt />
-        <PwaInstallPrompt />
         <WelcomeTour />
         <SupportCenter />
         <Analytics />

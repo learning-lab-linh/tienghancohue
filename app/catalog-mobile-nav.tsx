@@ -6,7 +6,6 @@ import { ShadowingLink } from "@/components/shadowing-link";
 import { useEffect, useRef, useState } from "react";
 import { catalogNavItems, type CatalogNavKey } from "./catalog-nav";
 import { GoalGuideMenu } from "./goal-guide-menu";
-import { InstallAppHint } from "./install-app-hint";
 import { MemoryTipsMenu } from "./memory-tips-menu";
 import { readRememberedScope, rememberedFlashcardCountLabel } from "./study/remembered-terms";
 
@@ -142,7 +141,6 @@ export function CatalogMobileNav({ active }: { active: CatalogNavKey }) {
           <section className="catalog-drawer-utilities" aria-label="Tiện ích học tập">
             <small>TIỆN ÍCH</small>
             <div>
-              <InstallAppHint onBeforeOpen={closeDrawer} />
               <GoalGuideMenu onBeforeOpen={closeDrawer} showLabel />
               <MemoryTipsMenu onBeforeOpen={closeDrawer} />
             </div>
