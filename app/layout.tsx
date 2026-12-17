@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
 import { ShadowingIntroPrompt } from "@/components/shadowing-intro-prompt";
-import { WelcomeTour } from "@/components/welcome-tour";
 import { SupportCenter } from "@/components/support-center";
 import { LegacyPwaCleanup } from "@/components/legacy-pwa-cleanup";
 import {
@@ -75,7 +74,6 @@ export default function RootLayout({
           {children}
         </div>
         <ShadowingIntroPrompt />
-        <WelcomeTour />
         <SupportCenter />
         <LegacyPwaCleanup />
         <Analytics />

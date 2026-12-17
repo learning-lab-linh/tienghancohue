@@ -18585,52 +18585,6 @@ body:has(.paper-page) .support-center-trigger {
   }
 }
 
-.driver-popover.welcome-tour-popover {
-  max-width: 300px;
-  padding: 16px;
-  border-radius: 14px;
-  background: #fff;
-  color: #172a45;
-  box-shadow: 0 16px 38px rgb(19 42 70 / 22%);
-}
-.driver-popover.welcome-tour-popover .driver-popover-title {
-  padding-right: 24px;
-  color: #132a46;
-  font-size: 16px;
-  font-weight: 850;
-  line-height: 1.35;
-}
-.driver-popover.welcome-tour-popover .driver-popover-description {
-  color: #5b6d80;
-  font-size: 13px;
-  line-height: 1.55;
-}
-.driver-popover.welcome-tour-popover .driver-popover-progress-text {
-  color: #8491a1;
-  font-size: 12px;
-}
-.driver-popover.welcome-tour-popover .driver-popover-close-btn {
-  color: #9aa7b4;
-}
-.driver-popover.welcome-tour-popover .driver-popover-footer-btn {
-  min-height: 34px;
-  padding: 6px 12px;
-  border: 1px solid #dfe7ef;
-  border-radius: 8px;
-  background: #fff;
-  color: #24364d;
-  font-weight: 750;
-  text-shadow: none;
-}
-.driver-popover.welcome-tour-popover
-  .driver-popover-navigation-btns
-  button:last-child {
-  border-color: #62d6b8;
-  background: #62d6b8;
-  color: #102c36;
-  font-weight: 850;
-}
-
 .driver-popover.shadowing-watch-tour-popover {
   max-width: 310px;
   padding: 16px;
