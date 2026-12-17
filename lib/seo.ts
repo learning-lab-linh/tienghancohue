@@ -1,4 +1,18 @@
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/+$/, "");
+function configuredSiteUrl() {
+  const fallback = process.env.NODE_ENV === "production"
+    ? "https://tienghancohue.vercel.app"
+    : "http://localhost:3000";
+  const value = process.env.NEXT_PUBLIC_SITE_URL?.trim() || fallback;
+  try {
+    const url = new URL(value);
+    if (!/^https?:$/.test(url.protocol)) return fallback;
+    return url.toString().replace(/\/+$/, "");
+  } catch {
+    return fallback;
+  }
+}
+
+export const siteUrl = configuredSiteUrl();
 export const siteName = "TOPIK";
 
 export const defaultTitle = "Luyện thi TOPIK miễn phí — Đề thi I · II 기출문제, giải thích tiếng Việt";
