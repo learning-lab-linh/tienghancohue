@@ -1,10 +1,8 @@
 import "server-only";
 import type { Lesson } from "@/app/study/shadowing/lesson-catalog";
 import { exams } from "@/app/exam-registry";
-import { isFirestoreQuotaError, firestoreQuotaBackoffActive, rememberFirestoreQuota } from "./firestore-errors";
-import { readEntities, readEntity, usesEntities } from "./entities-store";
+import { readEntities, readEntity } from "./entities-store";
 import { examDocumentId, type EntityData, type EntityKind, type ExamCatalogEntry } from "./entities-model";
-import { isAdminConfigError } from "../admin/model";
 
 function localExamCatalog(): ExamCatalogEntry[] {
   return exams.map(exam => ({
@@ -14,27 +12,7 @@ function localExamCatalog(): ExamCatalogEntry[] {
 }
 
 export async function getExamCatalog(): Promise<ExamCatalogEntry[]> {
-  if (!usesEntities() || firestoreQuotaBackoffActive()) return localExamCatalog();
-  try {
-    const result = new Map<string, ExamCatalogEntry>();
-    for (const { data } of await readEntities({ kind: "exams" })) {
-      if (!Number(data.questionCount)) continue;
-      const id = String(data.examId);
-      const entry = result.get(id) ?? { id, year: Number(data.year), sections: [] };
-      entry.sections.push(`${data.level === "TOPIK I" ? "topik-i" : "topik-ii"}-${data.section}`);
-      result.set(id, entry);
-    }
-    return [...result.values()].sort((a, b) => b.year - a.year || Number(b.id) - Number(a.id));
-  } catch (error) {
-    if (isAdminConfigError(error)) {
-      console.warn("Firebase Admin is not configured; serving the local exam catalog");
-      return localExamCatalog();
-    }
-    if (!isFirestoreQuotaError(error)) throw error;
-    rememberFirestoreQuota();
-    console.error("Firestore quota exceeded; serving local exam catalog");
-    return localExamCatalog();
-  }
+  return localExamCatalog();
 }
 
 export async function readEntityExam(examId: string, level: string, section: string) {
