@@ -70,6 +70,10 @@ export default function AdminBoDeSetDetailPage() {
   const [audioMessage, setAudioMessage] = useState("");
   const [editForm, setEditForm] = useState({
     type: "",
+    instruction: "",
+    prompt: "",
+    passage: "",
+    blocks: "[]",
     content: "",
     option1: "",
     option2: "",
@@ -116,7 +120,7 @@ export default function AdminBoDeSetDetailPage() {
       setErrorQuestions("");
       try {
         const response = await fetch(
-          `/api/questions?testType=${testType}&setKey=${encodeURIComponent(setKey)}`
+          `/api/questions?testType=${testType}&setKey=${encodeURIComponent(setKey)}&includeAnswers=1`
         );
         const payload = await response.json();
         if (cancelled) return;
@@ -141,11 +145,15 @@ export default function AdminBoDeSetDetailPage() {
       if (!target) return;
       setEditForm({
         type: target.type || "",
+        instruction: target.instruction || "",
+        prompt: target.prompt || "",
+        passage: typeof target.passage === "string" ? target.passage : JSON.stringify(target.passage || "", null, 2),
+        blocks: JSON.stringify(target.blocks || [], null, 2),
         content: target.content || "",
-        option1: target.options?.[0] || "",
-        option2: target.options?.[1] || "",
-        option3: target.options?.[2] || "",
-        option4: target.options?.[3] || "",
+        option1: typeof target.options?.[0] === "string" ? target.options[0] : target.options?.[0]?.text || "",
+        option2: typeof target.options?.[1] === "string" ? target.options[1] : target.options?.[1]?.text || "",
+        option3: typeof target.options?.[2] === "string" ? target.options[2] : target.options?.[2]?.text || "",
+        option4: typeof target.options?.[3] === "string" ? target.options[3] : target.options?.[3]?.text || "",
         correctAnswer: target.correctAnswer || "",
         solution: target.solution || "",
       });
@@ -169,6 +177,9 @@ export default function AdminBoDeSetDetailPage() {
     setSavingQuestion(true);
     setSaveMessage("");
     try {
+      let passage = editForm.passage;
+      let blocks = [];
+      try { passage = editForm.passage.trim().startsWith("{") ? JSON.parse(editForm.passage) : editForm.passage; blocks = JSON.parse(editForm.blocks || "[]"); } catch { throw new Error("Passage/blocks phải là JSON hợp lệ."); }
       const response = await fetch("/api/questions", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
@@ -178,6 +189,10 @@ export default function AdminBoDeSetDetailPage() {
           setNumber: 0,
           id: Number(selectedQuestionId),
           type: editForm.type,
+          instruction: editForm.instruction,
+          prompt: editForm.prompt,
+          passage,
+          blocks,
           content: editForm.content,
           options: [editForm.option1, editForm.option2, editForm.option3, editForm.option4],
           correctAnswer: editForm.correctAnswer,
@@ -188,7 +203,7 @@ export default function AdminBoDeSetDetailPage() {
       if (!response.ok) throw new Error(payload.error || "Lưu thất bại");
       setSaveMessage("Đã lưu thành công.");
       const reload = await fetch(
-        `/api/questions?testType=${testType}&setKey=${encodeURIComponent(setKey)}`
+        `/api/questions?testType=${testType}&setKey=${encodeURIComponent(setKey)}&includeAnswers=1`
       );
       const rj = await reload.json();
       setQuestions(rj.data || []);
@@ -495,6 +510,16 @@ export default function AdminBoDeSetDetailPage() {
                 </Panel>
               ) : null}
 
+              <Panel title="Structured content (OCR / review)" icon={Type}>
+                <div className="space-y-3">
+                  <label className="block text-sm font-medium text-zinc-800">Hướng dẫn<input className="mt-1 h-11 w-full rounded-xl border border-zinc-300 px-3 text-sm" value={editForm.instruction} onChange={(e) => setEditForm((p) => ({ ...p, instruction: e.target.value }))} /></label>
+                  <label className="block text-sm font-medium text-zinc-800">Nội dung câu hỏi<textarea className="mt-1 min-h-20 w-full rounded-xl border border-zinc-300 px-3 py-2 text-sm" value={editForm.prompt} onChange={(e) => setEditForm((p) => ({ ...p, prompt: e.target.value }))} /></label>
+                  <label className="block text-sm font-medium text-zinc-800">Đoạn văn dùng chung (text hoặc JSON)<textarea className="mt-1 min-h-20 w-full rounded-xl border border-zinc-300 px-3 py-2 font-mono text-xs" value={editForm.passage} onChange={(e) => setEditForm((p) => ({ ...p, passage: e.target.value }))} /></label>
+                  <label className="block text-sm font-medium text-zinc-800">Blocks (JSON)<textarea className="mt-1 min-h-32 w-full rounded-xl border border-zinc-300 px-3 py-2 font-mono text-xs" value={editForm.blocks} onChange={(e) => setEditForm((p) => ({ ...p, blocks: e.target.value }))} /></label>
+                  <p className="text-xs text-zinc-500">Giữ ảnh gốc trong ô nội dung để đối chiếu; chỉ publish sau khi kiểm tra OCR và đáp án.</p>
+                </div>
+              </Panel>
+
               <Panel title="Nội dung & hình ảnh" icon={ImageIcon}>
                 <div className="flex flex-col gap-4 lg:flex-row lg:items-start">
                   <div className="min-w-0 flex-1 space-y-3">
@@ -602,7 +627,7 @@ export default function AdminBoDeSetDetailPage() {
                   </p>
                 ) : (
                   <p className="text-zinc-500">
-                    Lưu để ghi vào Supabase.
+                    Lưu vào dữ liệu nội bộ của dự án.
                   </p>
                 )}
               </div>

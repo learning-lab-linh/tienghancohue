@@ -7,7 +7,7 @@ import {
   listTopikQuestionSetKeysByType,
   listTopikSetsByType,
   updateTopikSetAudio,
-} from "@/lib/topikSupabase";
+} from "@/lib/examStore";
 import { deleteFirebaseFilesByUrls } from "@/lib/firebaseStorageServer";
 import { requireAdmin } from "@/lib/adminAuth";
 

@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { resolveQuizActor } from "@/lib/quizAccess";
 import { listResults, appendResult } from "@/lib/quizResultsFile";
+import { listTopikQuestionsBySet } from "@/lib/examStore";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -51,22 +52,26 @@ export async function POST(request) {
   if (!actor.ok) return actor.response;
 
   const body = await request.json();
-  const { testType, setNumber, score, totalQuestions, answers, setKey } = body;
+  const { testType, setNumber, totalQuestions, answers, setKey } = body;
 
-  if (!testType || typeof setNumber !== "number" || typeof score !== "number") {
+  if (!testType || !["listen", "reading"].includes(testType) || typeof setNumber !== "number" || !answers || typeof answers !== "object") {
     return NextResponse.json(
-      { error: "testType, setNumber, score là bắt buộc" },
+      { error: "testType, setNumber và answers là bắt buộc" },
       { status: 400 }
     );
   }
 
+  const questions = await listTopikQuestionsBySet(testType, setKey);
+  const answered = questions.filter((question) => ["1", "2", "3", "4"].includes(String(answers[question.id])));
+  const correct = questions.filter((question) => String(answers[question.id]) === String(question.correctAnswer)).length;
+  const score = correct * 2;
   const studentEmail = actor.isAdmin ? undefined : actor.email;
 
   const { id } = await appendResult({
     testType,
     setNumber,
     score,
-    totalQuestions,
+    totalQuestions: questions.length || totalQuestions,
     answers,
     setKey: typeof setKey === "string" ? setKey : undefined,
     studentEmail,
@@ -76,6 +81,11 @@ export async function POST(request) {
     {
       message: "Lưu kết quả thành công",
       id,
+      score,
+      correct,
+      wrong: answered.length - correct,
+      unanswered: questions.length - answered.length,
+      answerKey: Object.fromEntries(questions.map((question) => [question.id, String(question.correctAnswer)])),
     },
     { status: 201 }
   );

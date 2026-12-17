@@ -34,15 +34,24 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
-# ThiTracNghiem
-# Test
+# Tiếng Hàn Thu Huế
 
-## Du lieu
+Ứng dụng Next.js luyện thi TOPIK. Dữ liệu runtime được lưu trong thư mục `json/`, không cần dịch vụ database bên ngoài.
 
-- Du lieu dong luu tren Supabase:
-  - Lop hoc: `classes`
-  - Hoc vien theo lop: `class_members`
-  - Ket qua lam bai: `quiz_results`
-  - Bo de: `topik_sets`
-  - Cau hoi bo de: `topik_questions`
-- Chay SQL trong `supabase/schema.sql` tren Supabase SQL Editor truoc khi test API.
+## Dữ liệu nội bộ
+
+- `json/Listen.json`, `json/Reading.json`: câu hỏi structured/legacy và đáp án.
+- `json/quiz-sets.json`: metadata bộ đề và audio.
+- `json/quiz-results.json`: lịch sử làm bài.
+- `json/classes.json`, `json/class-members.json`: lớp học và thành viên.
+
+Các API server ghi JSON bằng file tạm rồi rename atomic để tránh file dở dang khi ghi.
+
+## Chạy dự án
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Nếu có file export dữ liệu cũ, có thể dùng script import JSON trước khi chạy production.

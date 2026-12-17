@@ -3,7 +3,7 @@ import {
   getTopikSetByKey,
   replaceTopikQuestions,
   updateTopikSetAudio,
-} from "@/lib/topikSupabase";
+} from "@/lib/examStore";
 import { requireAdmin } from "@/lib/adminAuth";
 
 export const runtime = "nodejs";

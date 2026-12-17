@@ -269,7 +269,7 @@ export default function TaoDePage() {
         });
       }
 
-      setUploadProgress("Đang lưu Supabase…");
+      setUploadProgress("Đang lưu dữ liệu vào dự án…");
       const response = await fetch("/api/exam-set/save", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
@@ -323,7 +323,7 @@ export default function TaoDePage() {
             <code className="rounded bg-rose-50 px-1">Reading91</code> (type + 4 lựa
             chọn rỗng). Đề <strong>nghe</strong>: sau khi tạo khung, nhập 50 ảnh
             (Firebase) và 50 đáp án; lưu vào{" "}
-            <code className="rounded bg-rose-50 px-1">Supabase</code>.
+            <code className="rounded bg-rose-50 px-1">dữ liệu nội bộ</code>.
           </p>
         </header>
 
@@ -427,7 +427,7 @@ export default function TaoDePage() {
                   disabled={saving}
                   className="rounded-xl bg-[#e5441a] px-5 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-[#cf3c15] disabled:opacity-60"
                 >
-                  {saving ? "Đang xử lý…" : "Upload Firebase & lưu Supabase"}
+                  {saving ? "Đang xử lý…" : "Upload & lưu vào dự án"}
                 </button>
               </div>
             </div>
