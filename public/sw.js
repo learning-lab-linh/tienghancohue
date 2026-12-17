@@ -1,4 +1,4 @@
-const CACHE_VERSION = "topik-practice-v15";
+const CACHE_VERSION = "topik-practice-v16";
 const APP_SHELL = [
   "/",
   "/site.webmanifest",
