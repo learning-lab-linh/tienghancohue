@@ -3,6 +3,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { ShadowingIntroPrompt } from "@/components/shadowing-intro-prompt";
 import { WelcomeTour } from "@/components/welcome-tour";
 import { SupportCenter } from "@/components/support-center";
+import { LegacyPwaCleanup } from "@/components/legacy-pwa-cleanup";
 import {
   defaultDescription,
   defaultKeywords,
@@ -76,6 +77,7 @@ export default function RootLayout({
         <ShadowingIntroPrompt />
         <WelcomeTour />
         <SupportCenter />
+        <LegacyPwaCleanup />
         <Analytics />
       </body>
     </html>
