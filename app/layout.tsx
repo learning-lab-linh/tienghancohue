@@ -1,11 +1,9 @@
 import type { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/next";
-import { FirebaseAnalytics } from "@/components/firebase-analytics";
 import { PwaInstallPrompt } from "@/components/pwa-install-prompt";
 import { PwaRegister } from "@/components/pwa-register";
 import { ShadowingIntroPrompt } from "@/components/shadowing-intro-prompt";
 import { WelcomeTour } from "@/components/welcome-tour";
-import { DelayedLoginPrompt } from "@/components/delayed-login-prompt";
 import { SupportCenter } from "@/components/support-center";
 import {
   defaultDescription,
@@ -75,17 +73,14 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">
           Bỏ qua điều hướng
         </a>
-        <DelayedLoginPrompt>
-          <div id="main-content" tabIndex={-1}>
-            {children}
-          </div>
-        </DelayedLoginPrompt>
+        <div id="main-content" tabIndex={-1}>
+          {children}
+        </div>
         <PwaRegister />
         <ShadowingIntroPrompt />
         <PwaInstallPrompt />
         <WelcomeTour />
         <SupportCenter />
-        <FirebaseAnalytics />
         <Analytics />
       </body>
     </html>
