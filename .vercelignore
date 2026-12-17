@@ -1,0 +1,11 @@
+.next/
+.next-prod/
+node_modules/
+.git/
+.codegraph/
+.cursor/
+coverage/
+.DS_Store
+*.tsbuildinfo
+.env*
+vercel.env
