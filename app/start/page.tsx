@@ -1,10 +1,5 @@
-import { notFound } from "next/navigation";
-import { isSupportedExam } from "../exam-registry";
-import { ExamApp } from "../exam-app";
-import { examRouteParams, type RouteSearchParams } from "../exam-route";
+import { StartClient } from "./start-client";
 
-export default async function StartPage({ searchParams }: { searchParams: RouteSearchParams }) {
-  const { examId, level, section } = await examRouteParams(searchParams);
-  if (!isSupportedExam(examId)) notFound();
-  return <ExamApp examId={examId} initialScreen="intro" initialLevel={level} initialSection={section} />;
+export default function StartPage() {
+  return <StartClient />;
 }
