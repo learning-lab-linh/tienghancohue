@@ -1,0 +1,668 @@
+[
+  {
+    "term": "착하다",
+    "meaning": "tốt bụng",
+    "antonym": "악하다",
+    "antonymMeaning": "xấu bụng"
+  },
+  {
+    "term": "똑똑하다",
+    "meaning": "thông minh",
+    "antonym": "바보",
+    "antonymMeaning": "ngu"
+  },
+  {
+    "term": "믿음직하다",
+    "meaning": "đáng tin cậy",
+    "antonym": "거짓말쟁이",
+    "antonymMeaning": "hay nói dối, hay nói xạo"
+  },
+  {
+    "term": "성실하다",
+    "meaning": "thật thà",
+    "antonym": "거짓되다",
+    "antonymMeaning": "gian dối"
+  },
+  {
+    "term": "관대하다",
+    "meaning": "hào phóng",
+    "antonym": "인색하다",
+    "antonymMeaning": "keo kiệt, kiệt sỉ"
+  },
+  {
+    "term": "어른스럽다",
+    "meaning": "chín chắn",
+    "antonym": "아이 같다",
+    "antonymMeaning": "tính trẻ con"
+  },
+  {
+    "term": "근면하다",
+    "meaning": "chăm chỉ",
+    "antonym": "게으르다",
+    "antonymMeaning": "lười"
+  },
+  {
+    "term": "교양 있다",
+    "meaning": "có văn hóa",
+    "antonym": "교양 없다",
+    "antonymMeaning": "không có văn hóa"
+  },
+  {
+    "term": "부자",
+    "meaning": "giàu có, nhiều tiền",
+    "antonym": "가난뱅이",
+    "antonymMeaning": "nghèo"
+  },
+  {
+    "term": "고상하다",
+    "meaning": "nết na, cao cấp",
+    "antonym": "저속하다",
+    "antonymMeaning": "thô tục, hư hỏng"
+  },
+  {
+    "term": "효성스럽다",
+    "meaning": "có hiếu",
+    "antonym": "불효하다",
+    "antonymMeaning": "bất hiếu"
+  },
+  {
+    "term": "예의 바르다",
+    "meaning": "lịch sự",
+    "antonym": "무례하다",
+    "antonymMeaning": "mất lịch sự"
+  },
+  {
+    "term": "밝다",
+    "meaning": "sáng",
+    "antonym": "어둡다",
+    "antonymMeaning": "tối"
+  },
+  {
+    "term": "말주변이 있다",
+    "meaning": "khéo ăn nói",
+    "antonym": "말주변이 없다",
+    "antonymMeaning": "không khéo ăn nói"
+  },
+  {
+    "term": "말이 많다",
+    "meaning": "nói nhiều",
+    "antonym": "과묵하다",
+    "antonymMeaning": "nói ít"
+  },
+  {
+    "term": "깨끗하다",
+    "meaning": "sạch",
+    "antonym": "더럽다",
+    "antonymMeaning": "dơ, bẩn"
+  },
+  {
+    "term": "예쁘다",
+    "meaning": "đẹp",
+    "antonym": "못생기다",
+    "antonymMeaning": "xấu xí"
+  },
+  {
+    "term": "새롭다",
+    "meaning": "mới",
+    "antonym": "낡다",
+    "antonymMeaning": "cũ"
+  },
+  {
+    "term": "좋다",
+    "meaning": "tốt",
+    "antonym": "나쁘다",
+    "antonymMeaning": "xấu"
+  },
+  {
+    "term": "길다",
+    "meaning": "dài",
+    "antonym": "짧다",
+    "antonymMeaning": "ngắn"
+  },
+  {
+    "term": "좋아하다",
+    "meaning": "thích",
+    "antonym": "싫어하다",
+    "antonymMeaning": "ghét"
+  },
+  {
+    "term": "맛있다",
+    "meaning": "ngon",
+    "antonym": "맛없다",
+    "antonymMeaning": "dở"
+  },
+  {
+    "term": "능숙하다",
+    "meaning": "giỏi",
+    "antonym": "서투르다",
+    "antonymMeaning": "dở, yếu"
+  },
+  {
+    "term": "강하다",
+    "meaning": "mạnh",
+    "antonym": "약하다",
+    "antonymMeaning": "yếu"
+  },
+  {
+    "term": "즐겁다",
+    "meaning": "vui vẻ",
+    "antonym": "슬프다",
+    "antonymMeaning": "buồn"
+  },
+  {
+    "term": "기쁘다",
+    "meaning": "vui sướng",
+    "antonym": "슬프다",
+    "antonymMeaning": "buồn"
+  },
+  {
+    "term": "달다",
+    "meaning": "ngọt",
+    "antonym": "맵다",
+    "antonymMeaning": "cay"
+  },
+  {
+    "term": "크다",
+    "meaning": "lớn, to",
+    "antonym": "작다",
+    "antonymMeaning": "nhỏ, bé"
+  },
+  {
+    "term": "건강하다",
+    "meaning": "khỏe",
+    "antonym": "아프다",
+    "antonymMeaning": "bị bệnh"
+  },
+  {
+    "term": "편리하다",
+    "meaning": "tiện lợi",
+    "antonym": "불편하다",
+    "antonymMeaning": "bất tiện"
+  },
+  {
+    "term": "뜨겁다",
+    "meaning": "nóng",
+    "antonym": "시원하다",
+    "antonymMeaning": "mát mẻ"
+  },
+  {
+    "term": "쉽다",
+    "meaning": "dễ",
+    "antonym": "어렵다",
+    "antonymMeaning": "khó"
+  },
+  {
+    "term": "높다",
+    "meaning": "cao",
+    "antonym": "낮다",
+    "antonymMeaning": "thấp"
+  },
+  {
+    "term": "비싸다",
+    "meaning": "đắt",
+    "antonym": "싸다",
+    "antonymMeaning": "rẻ"
+  },
+  {
+    "term": "바쁘다",
+    "meaning": "bận rộn",
+    "antonym": "한가하다",
+    "antonymMeaning": "rảnh, rỗi"
+  },
+  {
+    "term": "하얗다",
+    "meaning": "trắng",
+    "antonym": "검다",
+    "antonymMeaning": "đen"
+  },
+  {
+    "term": "좁다",
+    "meaning": "hẹp, chật",
+    "antonym": "넓다",
+    "antonymMeaning": "rộng"
+  },
+  {
+    "term": "많다",
+    "meaning": "nhiều",
+    "antonym": "적다",
+    "antonymMeaning": "ít"
+  },
+  {
+    "term": "시끄럽다",
+    "meaning": "ồn ào, náo nhiệt",
+    "antonym": "조용하다",
+    "antonymMeaning": "yên tĩnh"
+  },
+  {
+    "term": "무겁다",
+    "meaning": "nặng",
+    "antonym": "가볍다",
+    "antonymMeaning": "nhẹ"
+  },
+  {
+    "term": "향기",
+    "meaning": "thơm, hương thơm",
+    "antonym": "냄새",
+    "antonymMeaning": "hôi, hôi tanh, thối"
+  },
+  {
+    "term": "짙다",
+    "meaning": "đặc",
+    "antonym": "옅다",
+    "antonymMeaning": "loãng, nhạt"
+  },
+  {
+    "term": "두껍다",
+    "meaning": "dày",
+    "antonym": "얇다",
+    "antonymMeaning": "mỏng"
+  },
+  {
+    "term": "깊다",
+    "meaning": "sâu",
+    "antonym": "얕다",
+    "antonymMeaning": "nông, cạn"
+  },
+  {
+    "term": "빠르다",
+    "meaning": "nhanh, sớm",
+    "antonym": "느리다",
+    "antonymMeaning": "chậm, trễ, muộn"
+  },
+  {
+    "term": "딱딱하다",
+    "meaning": "cứng",
+    "antonym": "부드럽다",
+    "antonymMeaning": "mềm, dẻo"
+  },
+  {
+    "term": "멀다",
+    "meaning": "xa",
+    "antonym": "가깝다",
+    "antonymMeaning": "gần"
+  },
+  {
+    "term": "젊다",
+    "meaning": "trẻ",
+    "antonym": "늙다",
+    "antonymMeaning": "già"
+  },
+  {
+    "term": "위",
+    "meaning": "trên",
+    "antonym": "아래",
+    "antonymMeaning": "dưới"
+  },
+  {
+    "term": "앞",
+    "meaning": "trước",
+    "antonym": "뒤",
+    "antonymMeaning": "sau"
+  },
+  {
+    "term": "오른쪽",
+    "meaning": "phải",
+    "antonym": "왼쪽",
+    "antonymMeaning": "trái"
+  },
+  {
+    "term": "우회전",
+    "meaning": "rẽ phải",
+    "antonym": "좌회전",
+    "antonymMeaning": "rẽ trái"
+  },
+  {
+    "term": "안",
+    "meaning": "bên trong",
+    "antonym": "밖",
+    "antonymMeaning": "bên ngoài"
+  },
+  {
+    "term": "아침",
+    "meaning": "sáng",
+    "antonym": "저녁",
+    "antonymMeaning": "tối"
+  },
+  {
+    "term": "상태가 좋다",
+    "meaning": "tình trạng tốt",
+    "antonym": "상태가 나쁘다",
+    "antonymMeaning": "tình trạng xấu"
+  },
+  {
+    "term": "몸에 좋다",
+    "meaning": "tốt cho cơ thể",
+    "antonym": "몸에 나쁘다",
+    "antonymMeaning": "có hại cho cơ thể"
+  },
+  {
+    "term": "기분 좋다",
+    "meaning": "thoải mái",
+    "antonym": "기분 나쁘다",
+    "antonymMeaning": "không thoải mái"
+  },
+  {
+    "term": "안전하다",
+    "meaning": "an toàn",
+    "antonym": "위험하다",
+    "antonymMeaning": "nguy hiểm"
+  },
+  {
+    "term": "질문",
+    "meaning": "câu hỏi",
+    "antonym": "대답",
+    "antonymMeaning": "câu trả lời"
+  },
+  {
+    "term": "희극",
+    "meaning": "hài kịch",
+    "antonym": "비극",
+    "antonymMeaning": "bi kịch"
+  },
+  {
+    "term": "매우",
+    "meaning": "rất",
+    "antonym": "별로",
+    "antonymMeaning": "không lắm"
+  },
+  {
+    "term": "예의",
+    "meaning": "lễ phép",
+    "antonym": "실례",
+    "antonymMeaning": "thất lễ"
+  },
+  {
+    "term": "안정",
+    "meaning": "ổn định",
+    "antonym": "불안",
+    "antonymMeaning": "bất an"
+  },
+  {
+    "term": "괜찮다",
+    "meaning": "không sao",
+    "antonym": "심각하다",
+    "antonymMeaning": "nghiêm trọng"
+  },
+  {
+    "term": "기억하다",
+    "meaning": "nhớ",
+    "antonym": "잊다",
+    "antonymMeaning": "quên"
+  },
+  {
+    "term": "서다",
+    "meaning": "đứng",
+    "antonym": "앉다",
+    "antonymMeaning": "ngồi"
+  },
+  {
+    "term": "이기다",
+    "meaning": "thắng",
+    "antonym": "지다",
+    "antonymMeaning": "thua"
+  },
+  {
+    "term": "웃다",
+    "meaning": "cười",
+    "antonym": "울다",
+    "antonymMeaning": "khóc"
+  },
+  {
+    "term": "칭찬하다",
+    "meaning": "khen",
+    "antonym": "꾸짖다",
+    "antonymMeaning": "la, mắng"
+  },
+  {
+    "term": "시작하다",
+    "meaning": "bắt đầu",
+    "antonym": "끝나다",
+    "antonymMeaning": "kết thúc"
+  },
+  {
+    "term": "만족하다",
+    "meaning": "thỏa mãn",
+    "antonym": "불만스럽다",
+    "antonymMeaning": "bất mãn"
+  },
+  {
+    "term": "공부하다",
+    "meaning": "học",
+    "antonym": "놀다",
+    "antonymMeaning": "chơi"
+  },
+  {
+    "term": "자다",
+    "meaning": "ngủ",
+    "antonym": "일어나다",
+    "antonymMeaning": "thức dậy"
+  },
+  {
+    "term": "없애다",
+    "meaning": "làm mất",
+    "antonym": "남다",
+    "antonymMeaning": "còn lại"
+  },
+  {
+    "term": "걷다",
+    "meaning": "đi bộ",
+    "antonym": "달리다",
+    "antonymMeaning": "chạy"
+  },
+  {
+    "term": "들다",
+    "meaning": "vào",
+    "antonym": "나다",
+    "antonymMeaning": "ra"
+  },
+  {
+    "term": "넣다",
+    "meaning": "cho vào",
+    "antonym": "꺼내다",
+    "antonymMeaning": "lấy ra"
+  },
+  {
+    "term": "계속하다",
+    "meaning": "tiếp tục",
+    "antonym": "쉬다",
+    "antonymMeaning": "nghỉ ngơi"
+  },
+  {
+    "term": "오르다",
+    "meaning": "lên",
+    "antonym": "내리다",
+    "antonymMeaning": "xuống"
+  },
+  {
+    "term": "일하다",
+    "meaning": "làm",
+    "antonym": "쉬다",
+    "antonymMeaning": "nghỉ làm"
+  },
+  {
+    "term": "재미있다",
+    "meaning": "thú vị",
+    "antonym": "싫증나다",
+    "antonymMeaning": "chán"
+  },
+  {
+    "term": "입다",
+    "meaning": "mặc",
+    "antonym": "벗다",
+    "antonymMeaning": "cởi"
+  },
+  {
+    "term": "말하다",
+    "meaning": "nói",
+    "antonym": "듣다",
+    "antonymMeaning": "nghe"
+  },
+  {
+    "term": "주다",
+    "meaning": "cho, tặng",
+    "antonym": "받다",
+    "antonymMeaning": "nhận"
+  },
+  {
+    "term": "따뜻하다",
+    "meaning": "ấm áp",
+    "antonym": "시원하다",
+    "antonymMeaning": "mát mẻ"
+  },
+  {
+    "term": "전쟁",
+    "meaning": "chiến tranh",
+    "antonym": "평화",
+    "antonymMeaning": "hòa bình"
+  },
+  {
+    "term": "인기 있다",
+    "meaning": "được hâm mộ",
+    "antonym": "인기 없다",
+    "antonymMeaning": "không được hâm mộ"
+  },
+  {
+    "term": "마르다",
+    "meaning": "khô",
+    "antonym": "젖다",
+    "antonymMeaning": "ướt"
+  },
+  {
+    "term": "우선",
+    "meaning": "trước hết",
+    "antonym": "결국",
+    "antonymMeaning": "cuối cùng"
+  },
+  {
+    "term": "가끔",
+    "meaning": "thỉnh thoảng",
+    "antonym": "항상",
+    "antonymMeaning": "thường xuyên"
+  },
+  {
+    "term": "자주",
+    "meaning": "thường, hay",
+    "antonym": "드물다",
+    "antonymMeaning": "hiếm khi"
+  },
+  {
+    "term": "엄격하다",
+    "meaning": "nghiêm khắc",
+    "antonym": "다정하다",
+    "antonymMeaning": "hiền lành"
+  },
+  {
+    "term": "찬성",
+    "meaning": "tán thành",
+    "antonym": "반대",
+    "antonymMeaning": "phản đối"
+  },
+  {
+    "term": "섬",
+    "meaning": "đảo",
+    "antonym": "육지",
+    "antonymMeaning": "lục địa"
+  },
+  {
+    "term": "급하다",
+    "meaning": "gấp",
+    "antonym": "느긋하다",
+    "antonymMeaning": "chậm rãi"
+  },
+  {
+    "term": "행복",
+    "meaning": "hạnh phúc",
+    "antonym": "불행",
+    "antonymMeaning": "bất hạnh"
+  },
+  {
+    "term": "사실",
+    "meaning": "sự thật",
+    "antonym": "거짓말",
+    "antonymMeaning": "lời nói dối"
+  },
+  {
+    "term": "외부",
+    "meaning": "bên ngoài",
+    "antonym": "내부",
+    "antonymMeaning": "bên trong"
+  },
+  {
+    "term": "살찌다",
+    "meaning": "mập lên",
+    "antonym": "말라가다",
+    "antonymMeaning": "gầy đi"
+  },
+  {
+    "term": "산",
+    "meaning": "núi",
+    "antonym": "바다",
+    "antonymMeaning": "biển"
+  },
+  {
+    "term": "출발",
+    "meaning": "xuất phát",
+    "antonym": "도착",
+    "antonymMeaning": "đến nơi"
+  },
+  {
+    "term": "증가",
+    "meaning": "tăng lên",
+    "antonym": "감소",
+    "antonymMeaning": "giảm xuống"
+  },
+  {
+    "term": "가늘다",
+    "meaning": "mảnh, gầy",
+    "antonym": "굵다",
+    "antonymMeaning": "to, mập"
+  },
+  {
+    "term": "출구",
+    "meaning": "cửa ra",
+    "antonym": "입구",
+    "antonymMeaning": "cửa vào"
+  },
+  {
+    "term": "냉방",
+    "meaning": "điều hòa lạnh",
+    "antonym": "난방",
+    "antonymMeaning": "điều hòa ấm"
+  },
+  {
+    "term": "성공하다",
+    "meaning": "thành công",
+    "antonym": "실패하다",
+    "antonymMeaning": "thất bại"
+  },
+  {
+    "term": "입학",
+    "meaning": "nhập học",
+    "antonym": "졸업",
+    "antonymMeaning": "tốt nghiệp"
+  },
+  {
+    "term": "단순하다",
+    "meaning": "đơn giản",
+    "antonym": "복잡하다",
+    "antonymMeaning": "phức tạp"
+  },
+  {
+    "term": "예습하다",
+    "meaning": "soạn bài, học trước",
+    "antonym": "복습하다",
+    "antonymMeaning": "ôn bài"
+  },
+  {
+    "term": "동쪽",
+    "meaning": "phía đông",
+    "antonym": "서쪽",
+    "antonymMeaning": "phía tây"
+  },
+  {
+    "term": "남쪽",
+    "meaning": "phía nam",
+    "antonym": "북쪽",
+    "antonymMeaning": "phía bắc"
+  }
+]

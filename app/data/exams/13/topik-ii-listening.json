@@ -1,0 +1,707 @@
+{
+  "audio": "/exams/13/listening/topik-13-listening.mp3",
+  "questions": [
+    {
+      "num": 1,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q1.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 2,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q2.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 3,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q3.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 4,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q4.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 5,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q5.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 6,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q6.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 7,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q7.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 8,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q8.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 9,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q9.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 10,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q10.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 11,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q11.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 12,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q12.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 13,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q13.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 14,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q14.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 15,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q15.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 16,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q16.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 17,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q17.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 18,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q18.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 19,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q19.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 20,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q20.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 21,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q21.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 22,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q22.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 23,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q23.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 24,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q24.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 25,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q25.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 26,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q26.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 27,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q27.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 28,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q28.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 29,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q29.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 30,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q30.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 31,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q31.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 32,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q32.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 33,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q33.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 34,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q34.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 35,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q35.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 36,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q36.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 37,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q37.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 38,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q38.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 39,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q39.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 40,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q40.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 41,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q41.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 42,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q42.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 43,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q43.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 44,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q44.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 45,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q45.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 46,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q46.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 47,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q47.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 48,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q48.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 49,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q49.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 50,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/13/listening/q50.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    }
+  ],
+  "answers": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 2,
+    "5": 3,
+    "6": 3,
+    "7": 4,
+    "8": 4,
+    "9": 4,
+    "10": 1,
+    "11": 2,
+    "12": 1,
+    "13": 2,
+    "14": 2,
+    "15": 3,
+    "16": 2,
+    "17": 2,
+    "18": 3,
+    "19": 2,
+    "20": 1,
+    "21": 3,
+    "22": 1,
+    "23": 2,
+    "24": 4,
+    "25": 3,
+    "26": 2,
+    "27": 2,
+    "28": 1,
+    "29": 4,
+    "30": 4,
+    "31": 3,
+    "32": 4,
+    "33": 4,
+    "34": 1,
+    "35": 1,
+    "36": 4,
+    "37": 3,
+    "38": 3,
+    "39": 3,
+    "40": 3,
+    "41": 1,
+    "42": 3,
+    "43": 4,
+    "44": 3,
+    "45": 3,
+    "46": 3,
+    "47": 2,
+    "48": 4,
+    "49": 4,
+    "50": 4
+  }
+}

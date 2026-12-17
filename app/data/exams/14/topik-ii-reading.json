@@ -1,0 +1,706 @@
+{
+  "questions": [
+    {
+      "num": 1,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q1.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 2,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q2.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 3,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q3.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 4,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q4.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 5,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q5.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 6,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q6.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 7,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q7.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 8,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q8.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 9,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q9.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 10,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q10.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 11,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q11.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 12,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q12.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 13,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q13.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 14,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q14.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 15,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q15.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 16,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q16.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 17,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q17.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 18,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q18.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 19,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q19.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 20,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q20.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 21,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q21.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 22,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q22.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 23,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q23.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 24,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q24.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 25,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q25.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 26,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q26.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 27,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q27.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 28,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q28.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 29,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q29.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 30,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q30.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 31,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q31.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 32,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q32.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 33,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q33.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 34,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q34.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 35,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q35.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 36,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q36.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 37,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q37.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 38,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q38.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 39,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q39.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 40,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q40.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 41,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q41.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 42,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q42.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 43,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q43.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 44,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q44.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 45,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q45.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 46,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q46.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 47,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q47.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 48,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q48.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 49,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q49.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    },
+    {
+      "num": 50,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "type": "image",
+      "image": "/exams/14/reading/q50.png",
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "points": 2
+    }
+  ],
+  "answers": {
+    "1": 2,
+    "2": 2,
+    "3": 4,
+    "4": 1,
+    "5": 3,
+    "6": 4,
+    "7": 3,
+    "8": 2,
+    "9": 3,
+    "10": 3,
+    "11": 4,
+    "12": 2,
+    "13": 2,
+    "14": 3,
+    "15": 4,
+    "16": 1,
+    "17": 2,
+    "18": 1,
+    "19": 4,
+    "20": 3,
+    "21": 2,
+    "22": 2,
+    "23": 1,
+    "24": 4,
+    "25": 3,
+    "26": 3,
+    "27": 2,
+    "28": 2,
+    "29": 2,
+    "30": 4,
+    "31": 3,
+    "32": 1,
+    "33": 2,
+    "34": 3,
+    "35": 2,
+    "36": 4,
+    "37": 4,
+    "38": 1,
+    "39": 4,
+    "40": 4,
+    "41": 3,
+    "42": 1,
+    "43": 2,
+    "44": 2,
+    "45": 4,
+    "46": 1,
+    "47": 2,
+    "48": 1,
+    "49": 3,
+    "50": 1
+  }
+}

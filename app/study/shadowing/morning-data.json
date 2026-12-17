@@ -1,0 +1,762 @@
+{
+  "sentences": [
+    {
+      "start": 11.13,
+      "end": 14.07,
+      "korean": "오늘도 아침을 시작할 수 있어서 감사하다.",
+      "vietnamese": "Hôm nay cũng cảm ơn vì có thể bắt đầu buổi sáng."
+    },
+    {
+      "start": 15.45,
+      "end": 18.45,
+      "korean": "눈을 뜨고 미소를 지을 수 있어서 감사하다.",
+      "vietnamese": "Cảm ơn vì có thể mở mắt và mỉm cười."
+    },
+    {
+      "start": 20.91,
+      "end": 25.83,
+      "korean": "기지개를 쭉 한 번 펴니 햇살이 들어오며 감사하다.",
+      "vietnamese": "Khi vươn người một lần, ánh nắng chiếu vào và cảm ơn."
+    },
+    {
+      "start": 28.17,
+      "end": 30.09,
+      "korean": "손가락을 움직일 수 있음에,",
+      "vietnamese": "Vì có thể cử động các ngón tay,"
+    },
+    {
+      "start": 30.45,
+      "end": 32.85,
+      "korean": "눈을 깜빡일 수 있음에 감사하다.",
+      "vietnamese": "và vì có thể chớp mắt, cảm ơn."
+    },
+    {
+      "start": 34.47,
+      "end": 38.01,
+      "korean": "양 볼에 바람을 가득 넣어.",
+      "vietnamese": "Hít đầy không khí vào hai má."
+    },
+    {
+      "start": 38.13,
+      "end": 42.33,
+      "korean": "다시 한 번 기지개를 쭉 펴니,",
+      "vietnamese": "Khi lại vươn người thêm một lần nữa,"
+    },
+    {
+      "start": 42.39,
+      "end": 45.69,
+      "korean": "오늘 아침이 왔구나, 새로운 하루의 시작이구나.",
+      "vietnamese": "tôi cảm thấy: buổi sáng hôm nay đã đến, một ngày mới đã bắt đầu."
+    },
+    {
+      "start": 46.83,
+      "end": 48.27,
+      "korean": "나는 활기가 느껴져.",
+      "vietnamese": "Tôi cảm thấy tràn đầy sức sống."
+    },
+    {
+      "start": 48.57,
+      "end": 50.31,
+      "korean": "이 아침을 맞이함에 감사하다.",
+      "vietnamese": "Cảm ơn vì đã đón nhận buổi sáng này."
+    },
+    {
+      "start": 51.39,
+      "end": 53.55,
+      "korean": "아침이 주는 생기에 감사하다.",
+      "vietnamese": "Cảm ơn sức sống mà buổi sáng mang lại."
+    },
+    {
+      "start": 55.53,
+      "end": 59.85,
+      "korean": "지금 이 순간, 여기에 내가 존재하고 있음에.",
+      "vietnamese": "Ngay lúc này, ở đây, vì tôi đang hiện hữu."
+    },
+    {
+      "start": 59.97,
+      "end": 62.97,
+      "korean": "아침 시간을 이렇게 기쁘게 보낼 수 있음에 감사하다.",
+      "vietnamese": "Cảm ơn vì có thể vui vẻ trải qua buổi sáng như thế này."
+    },
+    {
+      "start": 64.59,
+      "end": 68.25,
+      "korean": "이 세상에서 그 누구보다 내가 나를 사랑하고,",
+      "vietnamese": "Trên đời này, hơn bất kỳ ai, tôi yêu bản thân mình,"
+    },
+    {
+      "start": 69.57,
+      "end": 72.27,
+      "korean": "아끼고, 보살피고 있음에 감사하다.",
+      "vietnamese": "trân quý và chăm sóc chính mình, cảm ơn."
+    },
+    {
+      "start": 74.19,
+      "end": 76.89,
+      "korean": "아침을 맞이할 수 있음에 다시 한 번 감사한다.",
+      "vietnamese": "Một lần nữa, cảm ơn vì có thể đón nhận buổi sáng."
+    },
+    {
+      "start": 79.35,
+      "end": 81.45,
+      "korean": "날마다, 날마다 새로운 날이다.",
+      "vietnamese": "Mỗi ngày, mỗi ngày đều là một ngày mới."
+    },
+    {
+      "start": 82.59,
+      "end": 85.65,
+      "korean": "날마다, 날마다 더욱더 좋아진다.",
+      "vietnamese": "Mỗi ngày, mỗi ngày lại tốt đẹp hơn nữa."
+    },
+    {
+      "start": 88.77,
+      "end": 91.65,
+      "korean": "나는 이 아침에 느껴지는 감사한 기운으로",
+      "vietnamese": "Với nguồn cảm xúc biết ơn tôi cảm nhận trong buổi sáng này,"
+    },
+    {
+      "start": 92.31,
+      "end": 95.07,
+      "korean": "오늘 하루를 감사로 뒤덮을 것이다.",
+      "vietnamese": "tôi sẽ phủ đầy cả ngày hôm nay bằng lòng biết ơn."
+    },
+    {
+      "start": 96.99,
+      "end": 98.67,
+      "korean": "나는 이 나의 감사 에너지로",
+      "vietnamese": "Với năng lượng biết ơn của chính mình,"
+    },
+    {
+      "start": 99.33,
+      "end": 104.73,
+      "korean": "나를 만나는 모든 사람들, 나를 만나는 모든 사물들,",
+      "vietnamese": "tôi sẽ dành cho mọi người gặp gỡ tôi, mọi vật gặp gỡ tôi,"
+    },
+    {
+      "start": 104.79,
+      "end": 109.23,
+      "korean": "그 모든 것들에도 감사 에너지를 가득 퍼뜨릴 것이다.",
+      "vietnamese": "và lan tỏa tràn đầy năng lượng biết ơn đến tất cả những điều đó."
+    },
+    {
+      "start": 110.25,
+      "end": 114.15,
+      "korean": "오늘도 감사한 일이 그득한 하루를 시작한다.",
+      "vietnamese": "Hôm nay cũng bắt đầu một ngày đầy những điều đáng biết ơn."
+    },
+    {
+      "start": 115.05,
+      "end": 115.59,
+      "korean": "감사합니다.",
+      "vietnamese": "Xin cảm ơn."
+    }
+  ],
+  "wordTimes": [
+    [
+      {
+        "start": 11.13,
+        "end": 11.55
+      },
+      {
+        "start": 11.79,
+        "end": 12.27
+      },
+      {
+        "start": 12.33,
+        "end": 12.69
+      },
+      {
+        "start": 12.81,
+        "end": 12.87
+      },
+      {
+        "start": 12.99,
+        "end": 13.29
+      },
+      {
+        "start": 13.47,
+        "end": 14.07
+      }
+    ],
+    [
+      {
+        "start": 15.45,
+        "end": 15.69
+      },
+      {
+        "start": 15.87,
+        "end": 16.05
+      },
+      {
+        "start": 16.23,
+        "end": 16.59
+      },
+      {
+        "start": 16.71,
+        "end": 16.95
+      },
+      {
+        "start": 17.01,
+        "end": 17.07
+      },
+      {
+        "start": 17.13,
+        "end": 17.43
+      },
+      {
+        "start": 17.91,
+        "end": 18.45
+      }
+    ],
+    [
+      {
+        "start": 20.91,
+        "end": 21.45
+      },
+      {
+        "start": 21.69,
+        "end": 21.75
+      },
+      {
+        "start": 22.41,
+        "end": 22.47
+      },
+      {
+        "start": 22.53,
+        "end": 22.59
+      },
+      {
+        "start": 22.95,
+        "end": 23.19
+      },
+      {
+        "start": 24.27,
+        "end": 24.57
+      },
+      {
+        "start": 24.69,
+        "end": 25.17
+      },
+      {
+        "start": 25.29,
+        "end": 25.83
+      }
+    ],
+    [
+      {
+        "start": 28.17,
+        "end": 28.77
+      },
+      {
+        "start": 28.89,
+        "end": 29.25
+      },
+      {
+        "start": 29.37,
+        "end": 29.43
+      },
+      {
+        "start": 29.49,
+        "end": 30.09
+      }
+    ],
+    [
+      {
+        "start": 30.45,
+        "end": 30.69
+      },
+      {
+        "start": 30.81,
+        "end": 31.35
+      },
+      {
+        "start": 31.47,
+        "end": 31.53
+      },
+      {
+        "start": 31.59,
+        "end": 31.95
+      },
+      {
+        "start": 32.25,
+        "end": 32.85
+      }
+    ],
+    [
+      {
+        "start": 34.47,
+        "end": 34.53
+      },
+      {
+        "start": 34.65,
+        "end": 34.89
+      },
+      {
+        "start": 34.95,
+        "end": 35.25
+      },
+      {
+        "start": 35.43,
+        "end": 35.73
+      },
+      {
+        "start": 36.21,
+        "end": 38.01
+      }
+    ],
+    [
+      {
+        "start": 38.13,
+        "end": 38.19
+      },
+      {
+        "start": 38.31,
+        "end": 38.37
+      },
+      {
+        "start": 38.43,
+        "end": 38.49
+      },
+      {
+        "start": 39.09,
+        "end": 39.63
+      },
+      {
+        "start": 39.87,
+        "end": 39.93
+      },
+      {
+        "start": 40.59,
+        "end": 42.33
+      }
+    ],
+    [
+      {
+        "start": 42.39,
+        "end": 42.51
+      },
+      {
+        "start": 42.69,
+        "end": 42.99
+      },
+      {
+        "start": 43.17,
+        "end": 43.83
+      },
+      {
+        "start": 44.01,
+        "end": 44.19
+      },
+      {
+        "start": 44.37,
+        "end": 44.67
+      },
+      {
+        "start": 44.73,
+        "end": 45.69
+      }
+    ],
+    [
+      {
+        "start": 46.83,
+        "end": 47.01
+      },
+      {
+        "start": 47.19,
+        "end": 47.55
+      },
+      {
+        "start": 47.67,
+        "end": 48.27
+      }
+    ],
+    [
+      {
+        "start": 48.57,
+        "end": 48.63
+      },
+      {
+        "start": 48.69,
+        "end": 48.99
+      },
+      {
+        "start": 49.17,
+        "end": 49.71
+      },
+      {
+        "start": 49.77,
+        "end": 50.31
+      }
+    ],
+    [
+      {
+        "start": 51.39,
+        "end": 51.75
+      },
+      {
+        "start": 51.93,
+        "end": 52.11
+      },
+      {
+        "start": 52.29,
+        "end": 52.59
+      },
+      {
+        "start": 53.01,
+        "end": 53.55
+      }
+    ],
+    [
+      {
+        "start": 55.53,
+        "end": 55.71
+      },
+      {
+        "start": 56.07,
+        "end": 56.13
+      },
+      {
+        "start": 56.25,
+        "end": 57.45
+      },
+      {
+        "start": 57.51,
+        "end": 57.81
+      },
+      {
+        "start": 58.35,
+        "end": 58.53
+      },
+      {
+        "start": 58.71,
+        "end": 59.07
+      },
+      {
+        "start": 59.25,
+        "end": 59.85
+      }
+    ],
+    [
+      {
+        "start": 59.97,
+        "end": 60.15
+      },
+      {
+        "start": 60.27,
+        "end": 60.63
+      },
+      {
+        "start": 60.69,
+        "end": 60.93
+      },
+      {
+        "start": 61.11,
+        "end": 61.47
+      },
+      {
+        "start": 61.59,
+        "end": 61.77
+      },
+      {
+        "start": 61.89,
+        "end": 61.95
+      },
+      {
+        "start": 62.01,
+        "end": 62.37
+      },
+      {
+        "start": 62.49,
+        "end": 62.97
+      }
+    ],
+    [
+      {
+        "start": 64.59,
+        "end": 64.65
+      },
+      {
+        "start": 64.77,
+        "end": 65.19
+      },
+      {
+        "start": 65.43,
+        "end": 65.49
+      },
+      {
+        "start": 65.61,
+        "end": 66.09
+      },
+      {
+        "start": 66.69,
+        "end": 66.93
+      },
+      {
+        "start": 67.53,
+        "end": 67.77
+      },
+      {
+        "start": 67.83,
+        "end": 68.25
+      }
+    ],
+    [
+      {
+        "start": 69.57,
+        "end": 69.93
+      },
+      {
+        "start": 70.23,
+        "end": 70.77
+      },
+      {
+        "start": 70.89,
+        "end": 71.31
+      },
+      {
+        "start": 71.67,
+        "end": 72.27
+      }
+    ],
+    [
+      {
+        "start": 74.19,
+        "end": 74.55
+      },
+      {
+        "start": 74.73,
+        "end": 75.09
+      },
+      {
+        "start": 75.15,
+        "end": 75.21
+      },
+      {
+        "start": 75.27,
+        "end": 75.63
+      },
+      {
+        "start": 75.75,
+        "end": 75.81
+      },
+      {
+        "start": 75.93,
+        "end": 75.99
+      },
+      {
+        "start": 76.05,
+        "end": 76.11
+      },
+      {
+        "start": 76.23,
+        "end": 76.89
+      }
+    ],
+    [
+      {
+        "start": 79.35,
+        "end": 80.01
+      },
+      {
+        "start": 80.01,
+        "end": 80.31
+      },
+      {
+        "start": 80.61,
+        "end": 80.79
+      },
+      {
+        "start": 81.03,
+        "end": 81.45
+      }
+    ],
+    [
+      {
+        "start": 82.59,
+        "end": 83.13
+      },
+      {
+        "start": 83.19,
+        "end": 83.61
+      },
+      {
+        "start": 84.21,
+        "end": 84.87
+      },
+      {
+        "start": 85.05,
+        "end": 85.65
+      }
+    ],
+    [
+      {
+        "start": 88.77,
+        "end": 88.95
+      },
+      {
+        "start": 89.25,
+        "end": 89.31
+      },
+      {
+        "start": 89.55,
+        "end": 89.97
+      },
+      {
+        "start": 90.09,
+        "end": 90.45
+      },
+      {
+        "start": 90.69,
+        "end": 91.11
+      },
+      {
+        "start": 91.29,
+        "end": 91.65
+      }
+    ],
+    [
+      {
+        "start": 92.31,
+        "end": 92.49
+      },
+      {
+        "start": 92.73,
+        "end": 93.09
+      },
+      {
+        "start": 93.75,
+        "end": 94.17
+      },
+      {
+        "start": 94.29,
+        "end": 94.71
+      },
+      {
+        "start": 95.01,
+        "end": 95.07
+      }
+    ],
+    [
+      {
+        "start": 96.99,
+        "end": 97.17
+      },
+      {
+        "start": 97.35,
+        "end": 97.41
+      },
+      {
+        "start": 97.59,
+        "end": 97.83
+      },
+      {
+        "start": 97.89,
+        "end": 98.07
+      },
+      {
+        "start": 98.25,
+        "end": 98.67
+      }
+    ],
+    [
+      {
+        "start": 99.33,
+        "end": 99.51
+      },
+      {
+        "start": 99.63,
+        "end": 99.99
+      },
+      {
+        "start": 100.11,
+        "end": 100.17
+      },
+      {
+        "start": 100.47,
+        "end": 101.73
+      },
+      {
+        "start": 101.79,
+        "end": 101.97
+      },
+      {
+        "start": 102.09,
+        "end": 102.39
+      },
+      {
+        "start": 102.69,
+        "end": 102.75
+      },
+      {
+        "start": 103.29,
+        "end": 104.73
+      }
+    ],
+    [
+      {
+        "start": 104.79,
+        "end": 104.85
+      },
+      {
+        "start": 104.97,
+        "end": 105.03
+      },
+      {
+        "start": 105.33,
+        "end": 105.81
+      },
+      {
+        "start": 106.23,
+        "end": 106.41
+      },
+      {
+        "start": 106.65,
+        "end": 107.13
+      },
+      {
+        "start": 107.79,
+        "end": 107.97
+      },
+      {
+        "start": 108.51,
+        "end": 108.87
+      },
+      {
+        "start": 109.17,
+        "end": 109.23
+      }
+    ],
+    [
+      {
+        "start": 110.25,
+        "end": 110.67
+      },
+      {
+        "start": 111.87,
+        "end": 112.29
+      },
+      {
+        "start": 112.35,
+        "end": 112.53
+      },
+      {
+        "start": 112.65,
+        "end": 113.01
+      },
+      {
+        "start": 113.13,
+        "end": 113.49
+      },
+      {
+        "start": 113.55,
+        "end": 114.15
+      }
+    ],
+    [
+      {
+        "start": 115.05,
+        "end": 115.59
+      }
+    ]
+  ]
+}

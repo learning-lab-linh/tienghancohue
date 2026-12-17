@@ -1,0 +1,778 @@
+{
+  "sentences": [
+    {
+      "start": 10.35,
+      "end": 13.29,
+      "korean": "누구나 살면서 어려운 일을 겪을 때가 있는데요.",
+      "vietnamese": "Ai trong đời cũng có lúc phải trải qua những điều khó khăn."
+    },
+    {
+      "start": 14.19,
+      "end": 18.03,
+      "korean": "이렇게 위기 상황에 빠지면 희망을 잃기 쉽습니다.",
+      "vietnamese": "Khi rơi vào tình huống khủng hoảng như vậy, rất dễ đánh mất hy vọng."
+    },
+    {
+      "start": 19.17,
+      "end": 22.77,
+      "korean": "하지만 위기를 어떻게 바라보고 대처하느냐에 따라",
+      "vietnamese": "Nhưng tùy vào cách nhìn nhận và ứng phó với khủng hoảng,"
+    },
+    {
+      "start": 23.37,
+      "end": 24.99,
+      "korean": "상황이 달라질 수도 있지요.",
+      "vietnamese": "tình hình cũng có thể thay đổi."
+    },
+    {
+      "start": 27.93,
+      "end": 29.97,
+      "korean": "위기를 대하는 두 가지 자세.",
+      "vietnamese": "Hai thái độ khi đối mặt với khủng hoảng."
+    },
+    {
+      "start": 30.99,
+      "end": 33.81,
+      "korean": "술주정꾼 아버지 밑에서 자란 두 형제 가운데",
+      "vietnamese": "Trong hai anh em lớn lên với người cha nghiện rượu,"
+    },
+    {
+      "start": 34.59,
+      "end": 36.21,
+      "korean": "하나는 술주정꾼이 되었고,",
+      "vietnamese": "một người trở thành kẻ nghiện rượu,"
+    },
+    {
+      "start": 36.87,
+      "end": 38.55,
+      "korean": "다른 하나는 성자가 되었습니다.",
+      "vietnamese": "còn người kia trở thành thánh nhân."
+    },
+    {
+      "start": 40.11,
+      "end": 42.03,
+      "korean": "술주정꾼이 된 아들에게 물었습니다.",
+      "vietnamese": "Ông hỏi người con trai đã trở thành kẻ nghiện rượu:"
+    },
+    {
+      "start": 43.17,
+      "end": 45.69,
+      "korean": "\"당신은 왜 술주정꾼이 되었습니까?\"",
+      "vietnamese": "\"Vì sao anh lại trở thành kẻ nghiện rượu?\""
+    },
+    {
+      "start": 46.65,
+      "end": 49.17,
+      "korean": "그러자 주정꾼이 된 아들이 대답하였습니다.",
+      "vietnamese": "Thế rồi người con đã thành kẻ nghiện trả lời:"
+    },
+    {
+      "start": 50.49,
+      "end": 52.71,
+      "korean": "\"그럴 수밖에 없지 않습니까.\"",
+      "vietnamese": "\"Chẳng còn cách nào khác.\""
+    },
+    {
+      "start": 54.15,
+      "end": 55.95,
+      "korean": "목사가 된 아들에게도 물었습니다.",
+      "vietnamese": "Ông cũng hỏi người con đã trở thành mục sư:"
+    },
+    {
+      "start": 57.15,
+      "end": 59.97,
+      "korean": "\"왜 당신은 아버지가 술 마시는 것을 보고도",
+      "vietnamese": "\"Vì sao anh thấy cha uống rượu mà vẫn"
+    },
+    {
+      "start": 60.57,
+      "end": 61.95,
+      "korean": "술을 배우지 않았습니까?\"",
+      "vietnamese": "không học theo?\""
+    },
+    {
+      "start": 63.21,
+      "end": 65.01,
+      "korean": "목사가 된 아들도 대답했습니다.",
+      "vietnamese": "Người con đã trở thành mục sư cũng đáp:"
+    },
+    {
+      "start": 66.99,
+      "end": 68.91,
+      "korean": "\"그럴 수밖에 없지 않습니까.\"",
+      "vietnamese": "\"Chẳng còn cách nào khác.\""
+    },
+    {
+      "start": 70.35,
+      "end": 74.37,
+      "korean": "위기라는 말은 위태할 위(危)와 기회(機) 자로 이루어졌는데,",
+      "vietnamese": "Từ \"khủng hoảng\" được tạo thành từ hai chữ \"危\" (nguy hiểm) và \"機\" (cơ hội),"
+    },
+    {
+      "start": 75.21,
+      "end": 76.77,
+      "korean": "위기란 나쁜 것만이 아니라",
+      "vietnamese": "khủng hoảng không chỉ là điều xấu,"
+    },
+    {
+      "start": 77.49,
+      "end": 80.07,
+      "korean": "발전과 쇄신의 기회가 된다는 뜻입니다.",
+      "vietnamese": "mà còn là cơ hội để phát triển và đổi mới."
+    },
+    {
+      "start": 81.45,
+      "end": 84.93,
+      "korean": "삶을 살아가면서 어떠한 어려운 상황에 처하더라도",
+      "vietnamese": "Trong cuộc sống, dù rơi vào bất kỳ hoàn cảnh khó khăn nào,"
+    },
+    {
+      "start": 85.53,
+      "end": 87.93,
+      "korean": "자신이 포기하지 않고 최선을 다하여",
+      "vietnamese": "nếu mình không bỏ cuộc và cố gắng hết sức,"
+    },
+    {
+      "start": 88.53,
+      "end": 90.33,
+      "korean": "상황에 맞는 기질을 발휘한다면",
+      "vietnamese": "phát huy tố chất phù hợp với hoàn cảnh,"
+    },
+    {
+      "start": 90.99,
+      "end": 92.37,
+      "korean": "위기를 벗어날 수 있습니다.",
+      "vietnamese": "thì có thể thoát khỏi khủng hoảng."
+    },
+    {
+      "start": 93.93,
+      "end": 96.27,
+      "korean": "다만 그 위기를 어떻게 받아들이고,",
+      "vietnamese": "Chỉ là, cách ta đón nhận khủng hoảng ấy như thế nào,"
+    },
+    {
+      "start": 96.87,
+      "end": 100.47,
+      "korean": "어떤 길을 선택하느냐의 결정에서 시작될 뿐입니다.",
+      "vietnamese": "và chọn con đường nào, mới là điểm khởi đầu."
+    },
+    {
+      "start": 102.27,
+      "end": 105.99,
+      "korean": "\"연은 순풍이 아니라 역풍에 가장 높이 난다.\"",
+      "vietnamese": "\"Diều bay cao nhất không phải nhờ gió thuận, mà nhờ gió ngược.\""
+    },
+    {
+      "start": 107.13,
+      "end": 108.03,
+      "korean": "윈스턴 처칠",
+      "vietnamese": "Winston Churchill"
+    }
+  ],
+  "wordTimes": [
+    [
+      {
+        "start": 10.35,
+        "end": 10.65
+      },
+      {
+        "start": 10.77,
+        "end": 11.07
+      },
+      {
+        "start": 11.49,
+        "end": 11.79
+      },
+      {
+        "start": 11.91,
+        "end": 12.15
+      },
+      {
+        "start": 12.27,
+        "end": 12.51
+      },
+      {
+        "start": 12.57,
+        "end": 12.75
+      },
+      {
+        "start": 12.81,
+        "end": 13.29
+      }
+    ],
+    [
+      {
+        "start": 14.19,
+        "end": 14.49
+      },
+      {
+        "start": 14.85,
+        "end": 15.09
+      },
+      {
+        "start": 15.21,
+        "end": 15.57
+      },
+      {
+        "start": 15.63,
+        "end": 15.99
+      },
+      {
+        "start": 16.71,
+        "end": 17.01
+      },
+      {
+        "start": 17.19,
+        "end": 17.43
+      },
+      {
+        "start": 17.55,
+        "end": 18.03
+      }
+    ],
+    [
+      {
+        "start": 19.17,
+        "end": 19.41
+      },
+      {
+        "start": 20.19,
+        "end": 20.43
+      },
+      {
+        "start": 20.61,
+        "end": 20.91
+      },
+      {
+        "start": 21.15,
+        "end": 21.57
+      },
+      {
+        "start": 21.93,
+        "end": 22.71
+      },
+      {
+        "start": 22.71,
+        "end": 22.77
+      }
+    ],
+    [
+      {
+        "start": 23.37,
+        "end": 23.67
+      },
+      {
+        "start": 23.85,
+        "end": 24.21
+      },
+      {
+        "start": 24.27,
+        "end": 24.45
+      },
+      {
+        "start": 24.51,
+        "end": 24.99
+      }
+    ],
+    [
+      {
+        "start": 27.93,
+        "end": 28.11
+      },
+      {
+        "start": 28.35,
+        "end": 28.59
+      },
+      {
+        "start": 28.89,
+        "end": 28.95
+      },
+      {
+        "start": 29.01,
+        "end": 29.07
+      },
+      {
+        "start": 29.43,
+        "end": 29.97
+      }
+    ],
+    [
+      {
+        "start": 30.99,
+        "end": 31.59
+      },
+      {
+        "start": 31.77,
+        "end": 31.89
+      },
+      {
+        "start": 32.13,
+        "end": 32.37
+      },
+      {
+        "start": 32.55,
+        "end": 32.73
+      },
+      {
+        "start": 32.97,
+        "end": 33.03
+      },
+      {
+        "start": 33.21,
+        "end": 33.39
+      },
+      {
+        "start": 33.51,
+        "end": 33.81
+      }
+    ],
+    [
+      {
+        "start": 34.59,
+        "end": 34.89
+      },
+      {
+        "start": 35.13,
+        "end": 35.79
+      },
+      {
+        "start": 35.91,
+        "end": 36.21
+      }
+    ],
+    [
+      {
+        "start": 36.87,
+        "end": 36.93
+      },
+      {
+        "start": 37.17,
+        "end": 37.47
+      },
+      {
+        "start": 37.71,
+        "end": 37.95
+      },
+      {
+        "start": 38.13,
+        "end": 38.55
+      }
+    ],
+    [
+      {
+        "start": 40.11,
+        "end": 40.77
+      },
+      {
+        "start": 40.83,
+        "end": 40.89
+      },
+      {
+        "start": 40.95,
+        "end": 41.31
+      },
+      {
+        "start": 41.55,
+        "end": 42.03
+      }
+    ],
+    [
+      {
+        "start": 43.17,
+        "end": 43.59
+      },
+      {
+        "start": 43.95,
+        "end": 44.01
+      },
+      {
+        "start": 44.19,
+        "end": 44.85
+      },
+      {
+        "start": 44.97,
+        "end": 45.69
+      }
+    ],
+    [
+      {
+        "start": 46.65,
+        "end": 46.89
+      },
+      {
+        "start": 47.31,
+        "end": 47.79
+      },
+      {
+        "start": 47.85,
+        "end": 47.91
+      },
+      {
+        "start": 48.03,
+        "end": 48.21
+      },
+      {
+        "start": 48.39,
+        "end": 49.17
+      }
+    ],
+    [
+      {
+        "start": 50.49,
+        "end": 51.21
+      },
+      {
+        "start": 51.33,
+        "end": 51.69
+      },
+      {
+        "start": 51.81,
+        "end": 52.05
+      },
+      {
+        "start": 52.05,
+        "end": 52.71
+      }
+    ],
+    [
+      {
+        "start": 54.15,
+        "end": 54.51
+      },
+      {
+        "start": 54.63,
+        "end": 54.69
+      },
+      {
+        "start": 54.81,
+        "end": 55.29
+      },
+      {
+        "start": 55.47,
+        "end": 55.95
+      }
+    ],
+    [
+      {
+        "start": 57.15,
+        "end": 57.33
+      },
+      {
+        "start": 57.45,
+        "end": 57.81
+      },
+      {
+        "start": 58.17,
+        "end": 58.59
+      },
+      {
+        "start": 58.77,
+        "end": 58.83
+      },
+      {
+        "start": 59.01,
+        "end": 59.25
+      },
+      {
+        "start": 59.31,
+        "end": 59.37
+      },
+      {
+        "start": 59.61,
+        "end": 59.97
+      }
+    ],
+    [
+      {
+        "start": 60.57,
+        "end": 60.75
+      },
+      {
+        "start": 60.87,
+        "end": 61.17
+      },
+      {
+        "start": 61.17,
+        "end": 61.95
+      }
+    ],
+    [
+      {
+        "start": 63.21,
+        "end": 63.63
+      },
+      {
+        "start": 63.75,
+        "end": 63.81
+      },
+      {
+        "start": 63.87,
+        "end": 64.17
+      },
+      {
+        "start": 64.23,
+        "end": 65.01
+      }
+    ],
+    [
+      {
+        "start": 66.99,
+        "end": 67.29
+      },
+      {
+        "start": 67.41,
+        "end": 67.77
+      },
+      {
+        "start": 67.95,
+        "end": 68.25
+      },
+      {
+        "start": 68.25,
+        "end": 68.91
+      }
+    ],
+    [
+      {
+        "start": 70.35,
+        "end": 70.77
+      },
+      {
+        "start": 70.89,
+        "end": 71.13
+      },
+      {
+        "start": 71.79,
+        "end": 72.21
+      },
+      {
+        "start": 72.33,
+        "end": 72.57
+      },
+      {
+        "start": 72.93,
+        "end": 73.47
+      },
+      {
+        "start": 73.47,
+        "end": 73.71
+      },
+      {
+        "start": 73.77,
+        "end": 74.37
+      }
+    ],
+    [
+      {
+        "start": 75.21,
+        "end": 75.63
+      },
+      {
+        "start": 75.87,
+        "end": 76.05
+      },
+      {
+        "start": 76.23,
+        "end": 76.53
+      },
+      {
+        "start": 76.53,
+        "end": 76.77
+      }
+    ],
+    [
+      {
+        "start": 77.49,
+        "end": 77.91
+      },
+      {
+        "start": 78.27,
+        "end": 78.63
+      },
+      {
+        "start": 78.75,
+        "end": 78.99
+      },
+      {
+        "start": 79.23,
+        "end": 79.41
+      },
+      {
+        "start": 79.65,
+        "end": 80.07
+      }
+    ],
+    [
+      {
+        "start": 81.45,
+        "end": 81.69
+      },
+      {
+        "start": 81.87,
+        "end": 82.29
+      },
+      {
+        "start": 83.07,
+        "end": 83.49
+      },
+      {
+        "start": 83.61,
+        "end": 83.85
+      },
+      {
+        "start": 83.91,
+        "end": 84.33
+      },
+      {
+        "start": 84.45,
+        "end": 84.93
+      }
+    ],
+    [
+      {
+        "start": 85.53,
+        "end": 85.89
+      },
+      {
+        "start": 86.19,
+        "end": 86.55
+      },
+      {
+        "start": 86.67,
+        "end": 86.91
+      },
+      {
+        "start": 87.27,
+        "end": 87.63
+      },
+      {
+        "start": 87.75,
+        "end": 87.93
+      }
+    ],
+    [
+      {
+        "start": 88.53,
+        "end": 88.95
+      },
+      {
+        "start": 89.07,
+        "end": 89.25
+      },
+      {
+        "start": 89.37,
+        "end": 89.73
+      },
+      {
+        "start": 89.79,
+        "end": 90.33
+      }
+    ],
+    [
+      {
+        "start": 90.99,
+        "end": 91.23
+      },
+      {
+        "start": 91.53,
+        "end": 91.83
+      },
+      {
+        "start": 91.89,
+        "end": 91.95
+      },
+      {
+        "start": 92.01,
+        "end": 92.37
+      }
+    ],
+    [
+      {
+        "start": 93.93,
+        "end": 94.11
+      },
+      {
+        "start": 94.47,
+        "end": 94.53
+      },
+      {
+        "start": 94.77,
+        "end": 94.95
+      },
+      {
+        "start": 95.19,
+        "end": 95.49
+      },
+      {
+        "start": 95.67,
+        "end": 96.27
+      }
+    ],
+    [
+      {
+        "start": 96.87,
+        "end": 97.11
+      },
+      {
+        "start": 97.35,
+        "end": 97.53
+      },
+      {
+        "start": 97.65,
+        "end": 98.61
+      },
+      {
+        "start": 98.67,
+        "end": 99.15
+      },
+      {
+        "start": 99.51,
+        "end": 99.93
+      },
+      {
+        "start": 100.05,
+        "end": 100.47
+      }
+    ],
+    [
+      {
+        "start": 102.27,
+        "end": 102.57
+      },
+      {
+        "start": 102.93,
+        "end": 103.35
+      },
+      {
+        "start": 103.41,
+        "end": 103.59
+      },
+      {
+        "start": 104.31,
+        "end": 104.73
+      },
+      {
+        "start": 104.79,
+        "end": 104.85
+      },
+      {
+        "start": 105.15,
+        "end": 105.45
+      },
+      {
+        "start": 105.63,
+        "end": 105.99
+      }
+    ],
+    [
+      {
+        "start": 107.13,
+        "end": 107.43
+      },
+      {
+        "start": 107.73,
+        "end": 108.03
+      }
+    ]
+  ]
+}

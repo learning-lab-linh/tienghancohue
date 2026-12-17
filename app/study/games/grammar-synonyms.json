@@ -1,0 +1,528 @@
+[
+  {
+    "term": "-(으)ㄴ/는 것 같다",
+    "meaning": "Có vẻ, dường như",
+    "explanation": "Có vẻ, dường như. Thường gần ‘-(으)ㄴ/는 듯하다’, ‘-나 보다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ/는 듯하다",
+      "-나 보다",
+      "-(으)ㄴ/는 모양이다"
+    ],
+    "groupNumber": 1,
+    "groupTitle": "PHỎNG ĐOÁN · CÓ VẺ"
+  },
+  {
+    "term": "-(으)ㄹ 정도로",
+    "meaning": "Đến mức, đến nỗi",
+    "explanation": "Đến mức, đến nỗi. Thường gần ‘-(으)ㄹ 만큼’, ‘-(으)ㄹ 지경이다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 만큼",
+      "-(으)ㄹ 지경이다"
+    ],
+    "groupNumber": 2,
+    "groupTitle": "ĐẾN MỨC · ĐẾN NỖI"
+  },
+  {
+    "term": "-기 마련이다",
+    "meaning": "Đương nhiên, chắc chắn",
+    "explanation": "Đương nhiên, chắc chắn. Thường gần ‘-게 마련이다’, ‘-는 법이다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-게 마련이다",
+      "-는 법이다",
+      "-게 되어 있다"
+    ],
+    "groupNumber": 3,
+    "groupTitle": "ĐƯƠNG NHIÊN · QUY LUẬT"
+  },
+  {
+    "term": "-(으)ㄹ 수밖에 없다",
+    "meaning": "Không còn cách nào khác, phải",
+    "explanation": "Không còn cách nào khác, phải. Thường gần ‘-아/어야 할 뿐이다’, ‘-지 않을 수 없다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-아/어야 할 뿐이다",
+      "-지 않을 수 없다"
+    ],
+    "groupNumber": 4,
+    "groupTitle": "BẮT BUỘC · KHÔNG CÒN CÁCH"
+  },
+  {
+    "term": "-(으)ㄹ 뿐이다",
+    "meaning": "Chỉ, chỉ là / chỉ còn biết",
+    "explanation": "Chỉ, chỉ là / chỉ còn biết. Thường gần ‘-(으)ㄹ 따름이다’, ‘-만’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 따름이다",
+      "-만",
+      "-에 불과하다",
+      "-에 지나지 않다"
+    ],
+    "groupNumber": 5,
+    "groupTitle": "CHỈ · CHỈ LÀ"
+  },
+  {
+    "term": "-(으)ㄹ 뿐만 아니라",
+    "meaning": "Không những… mà còn",
+    "explanation": "Không những… mà còn. Thường gần ‘-(으)ㄴ/는 데다가’, ‘-(으)ㄹ 뿐더러’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ/는 데다가",
+      "-(으)ㄹ 뿐더러"
+    ],
+    "groupNumber": 6,
+    "groupTitle": "KHÔNG NHỮNG · MÀ CÒN"
+  },
+  {
+    "term": "-는 바람에",
+    "meaning": "Tại, do → nguyên nhân tiêu cực",
+    "explanation": "Tại, do → nguyên nhân tiêu cực. Thường gần ‘-느라고’, ‘-(으)ㄴ/는 탓에’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-느라고",
+      "-(으)ㄴ/는 탓에",
+      "-는 통에"
+    ],
+    "groupNumber": 7,
+    "groupTitle": "NGUYÊN NHÂN TIÊU CỰC"
+  },
+  {
+    "term": "-(으)ㄹ까 봐(서)",
+    "meaning": "E rằng, sợ rằng",
+    "explanation": "E rằng, sợ rằng. Thường gần ‘-(으)ㄹ 것 같아서’, ‘-(으)ㄹ세라’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 것 같아서",
+      "-(으)ㄹ세라"
+    ],
+    "groupNumber": 8,
+    "groupTitle": "E RẰNG · SỢ RẰNG"
+  },
+  {
+    "term": "-자마자",
+    "meaning": "Ngay sau khi…",
+    "explanation": "Ngay sau khi…. Thường gần ‘-는 대로’, ‘-기가 무섭게’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는 대로",
+      "-기가 무섭게",
+      "-기가 바쁘게"
+    ],
+    "groupNumber": 9,
+    "groupTitle": "NGAY SAU KHI"
+  },
+  {
+    "term": "-(으)ㄴ/는 셈이다",
+    "meaning": "Coi như, xem như",
+    "explanation": "Coi như, xem như. Thường gần ‘-(으)ㄴ 거나 같다’, ‘-(으)ㄴ 거나 마찬가지이다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ 거나 같다",
+      "-(으)ㄴ 거나 마찬가지이다",
+      "-(으)ㄴ 거나 다름없다"
+    ],
+    "groupNumber": 10,
+    "groupTitle": "COI NHƯ · XEM NHƯ"
+  },
+  {
+    "term": "-(으)나 마나",
+    "meaning": "Dù làm cũng vô ích",
+    "explanation": "Dù làm cũng vô ích. Thường gần ‘-아/어 봐야’, ‘-아/어 봐도’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-아/어 봐야",
+      "-아/어 봐도",
+      "-ㄴ다고 해도",
+      "-아/어 봤자"
+    ],
+    "groupNumber": 11,
+    "groupTitle": "DÙ LÀM CŨNG VÔ ÍCH"
+  },
+  {
+    "term": "-게",
+    "meaning": "Để…",
+    "explanation": "Để…. Thường gần ‘-도록’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-도록"
+    ],
+    "groupNumber": 12,
+    "groupTitle": "MỤC ĐÍCH · ĐỂ"
+  },
+  {
+    "term": "-는 길에",
+    "meaning": "Đang làm/đang đi thì…",
+    "explanation": "Đang làm/đang đi thì…. Thường gần ‘-다가’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-다가"
+    ],
+    "groupNumber": 13,
+    "groupTitle": "NHÂN TIỆN · TRÊN ĐƯỜNG"
+  },
+  {
+    "term": "-았/었어야 했는데",
+    "meaning": "Đáng lẽ ra",
+    "explanation": "Đáng lẽ ra. Thường gần ‘-았/었을 텐데’, ‘-(으)ㄹ걸 그랬는데’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-았/었을 텐데",
+      "-(으)ㄹ걸 그랬는데"
+    ],
+    "groupNumber": 14,
+    "groupTitle": "ĐÁNG LẼ · TIẾC NUỐI"
+  },
+  {
+    "term": "-(으)려고 참이다",
+    "meaning": "Đang định…",
+    "explanation": "Đang định…. Thường gần ‘-(으)려고 하다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)려고 하다"
+    ],
+    "groupNumber": 15,
+    "groupTitle": "ĐANG ĐỊNH"
+  },
+  {
+    "term": "-기 위해서",
+    "meaning": "Để, nhằm mục đích",
+    "explanation": "Để, nhằm mục đích. Thường gần ‘-(으)려고’, ‘-고자’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)려고",
+      "-고자"
+    ],
+    "groupNumber": 16,
+    "groupTitle": "MỤC ĐÍCH · NHẰM"
+  },
+  {
+    "term": "-는 대로",
+    "meaning": "Theo như…",
+    "explanation": "Theo như…. Thường gần ‘-는 것처럼’, ‘-는 것과 같이’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는 것처럼",
+      "-는 것과 같이"
+    ],
+    "groupNumber": 17,
+    "groupTitle": "THEO NHƯ"
+  },
+  {
+    "term": "-에 달려 있다",
+    "meaning": "Tùy thuộc vào",
+    "explanation": "Tùy thuộc vào. Thường gần ‘-기 나름이다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-기 나름이다"
+    ],
+    "groupNumber": 18,
+    "groupTitle": "TÙY THUỘC VÀO"
+  },
+  {
+    "term": "-(으)ㄹ지도 모르다",
+    "meaning": "Không biết chừng, có thể",
+    "explanation": "Không biết chừng, có thể. Thường gần ‘-(으)ㄹ 수(도) 있다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 수(도) 있다"
+    ],
+    "groupNumber": 19,
+    "groupTitle": "CÓ THỂ · KHÔNG CHẮC"
+  },
+  {
+    "term": "-(으)ㄹ 만하다",
+    "meaning": "Đáng để…",
+    "explanation": "Đáng để…. Thường gần ‘-(으)ㄹ 수 있다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 수 있다"
+    ],
+    "groupNumber": 20,
+    "groupTitle": "ĐÁNG ĐỂ"
+  },
+  {
+    "term": "-은/는커녕",
+    "meaning": "Đừng nói tới…, ngay cả…",
+    "explanation": "Đừng nói tới…, ngay cả…. Thường gần ‘-은/는 고사하고’, ‘-은/는 물론이고’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-은/는 고사하고",
+      "-은/는 물론이고",
+      "-은/는 말할 것도 없다"
+    ],
+    "groupNumber": 21,
+    "groupTitle": "ĐỪNG NÓI TỚI · NGAY CẢ"
+  },
+  {
+    "term": "-(으)ㄴ/는 척하다",
+    "meaning": "Giả vờ, tỏ vẻ",
+    "explanation": "Giả vờ, tỏ vẻ. Thường gần ‘-(으)ㄴ/는 체하다’, ‘-는 것처럼 행동하다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ/는 체하다",
+      "-는 것처럼 행동하다"
+    ],
+    "groupNumber": 22,
+    "groupTitle": "GIẢ VỜ"
+  },
+  {
+    "term": "-다가 보니까",
+    "meaning": "Cứ làm thì thấy…",
+    "explanation": "Cứ làm thì thấy…. Thường gần ‘-는 탓에’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는 탓에"
+    ],
+    "groupNumber": 23,
+    "groupTitle": "CỨ LÀM THÌ THẤY"
+  },
+  {
+    "term": "-듯이",
+    "meaning": "Như thể",
+    "explanation": "Như thể. Thường gần ‘-는 것처럼’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는 것처럼"
+    ],
+    "groupNumber": 24,
+    "groupTitle": "NHƯ THỂ"
+  },
+  {
+    "term": "-(으)ㄴ/는 반면에",
+    "meaning": "Ngược lại, trái lại",
+    "explanation": "Ngược lại, trái lại. Thường gần ‘-(으)ㄴ 데 반해’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ 데 반해"
+    ],
+    "groupNumber": 25,
+    "groupTitle": "TRÁI LẠI · ĐỐI LẬP"
+  },
+  {
+    "term": "-(으)면서(도)",
+    "meaning": "Và, vừa…",
+    "explanation": "Và, vừa…. Thường gần ‘-고서도’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-고서도"
+    ],
+    "groupNumber": 26,
+    "groupTitle": "VỪA · ĐỒNG THỜI"
+  },
+  {
+    "term": "-(으)ㄴ/는데(도)",
+    "meaning": "Mặc dù… nhưng",
+    "explanation": "Mặc dù… nhưng. Thường gần ‘-지만’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-지만"
+    ],
+    "groupNumber": 27,
+    "groupTitle": "MẶC DÙ · NHƯNG"
+  },
+  {
+    "term": "-(으)ㄴ/는가 하면",
+    "meaning": "Sự đối lập giữa hai vế",
+    "explanation": "Sự đối lập giữa hai vế. Thường gần ‘-기는 하지만’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-기는 하지만"
+    ],
+    "groupNumber": 28,
+    "groupTitle": "HAI VẾ ĐỐI LẬP"
+  },
+  {
+    "term": "-든지",
+    "meaning": "Dù…, hay… cũng được",
+    "explanation": "Dù…, hay… cũng được. Thường gần ‘-더라도’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-더라도"
+    ],
+    "groupNumber": 29,
+    "groupTitle": "DÙ · HAY · CŨNG ĐƯỢC"
+  },
+  {
+    "term": "-도록",
+    "meaning": "Cho đến khi",
+    "explanation": "Cho đến khi. Thường gần ‘-(으)ㄹ 때까지’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 때까지"
+    ],
+    "groupNumber": 30,
+    "groupTitle": "CHO ĐẾN KHI"
+  },
+  {
+    "term": "-ㄴ/는다기에/길래",
+    "meaning": "Vì nghe nói… nên",
+    "explanation": "Vì nghe nói… nên. Thường gần ‘-다고 해서’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-다고 해서"
+    ],
+    "groupNumber": 31,
+    "groupTitle": "VÌ NGHE NÓI"
+  },
+  {
+    "term": "-(으)려면",
+    "meaning": "Nếu muốn…",
+    "explanation": "Nếu muốn…. Thường gần ‘-기 위해서’, ‘-고 싶으면’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-기 위해서",
+      "-고 싶으면",
+      "-려거든",
+      "-자면"
+    ],
+    "groupNumber": 32,
+    "groupTitle": "NẾU MUỐN"
+  },
+  {
+    "term": "-아/어 보이다",
+    "meaning": "Trông có vẻ",
+    "explanation": "Trông có vẻ. Thường gần ‘-(으)ㄴ/는 것 같다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ/는 것 같다"
+    ],
+    "groupNumber": 33,
+    "groupTitle": "TRÔNG CÓ VẺ"
+  },
+  {
+    "term": "-(으)ㄹ 리가 없다",
+    "meaning": "Không có lý nào, không thể",
+    "explanation": "Không có lý nào, không thể. Thường gần ‘-(으)ㄹ 리만무하다’, ‘-(으)ㄹ 턱이 없다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 리만무하다",
+      "-(으)ㄹ 턱이 없다",
+      "-지 않았을 것이다"
+    ],
+    "groupNumber": 34,
+    "groupTitle": "KHÔNG THỂ · KHÔNG CÓ LÝ"
+  },
+  {
+    "term": "-기만 하다",
+    "meaning": "Cứ hễ, mỗi khi",
+    "explanation": "Cứ hễ, mỗi khi. Thường gần ‘-(으)ㄹ 때마다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 때마다"
+    ],
+    "groupNumber": 35,
+    "groupTitle": "CỨ HỄ · MỖI KHI"
+  },
+  {
+    "term": "-(으)ㄴ 채로",
+    "meaning": "Trong trạng thái…",
+    "explanation": "Trong trạng thái…. Thường gần ‘-고’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-고"
+    ],
+    "groupNumber": 36,
+    "groupTitle": "TRONG TRẠNG THÁI"
+  },
+  {
+    "term": "-고도",
+    "meaning": "Dù… nhưng cũng…",
+    "explanation": "Dù… nhưng cũng…. Thường gần ‘-는데도’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는데도"
+    ],
+    "groupNumber": 37,
+    "groupTitle": "DÙ · NHƯNG CŨNG"
+  },
+  {
+    "term": "-(으)ㄴ/는 줄 몰랐다",
+    "meaning": "Không nghĩ/không biết là…",
+    "explanation": "Không nghĩ/không biết là…. Thường gần ‘있는 줄 몰랐다’, ‘없다고 생각했다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "있는 줄 몰랐다",
+      "없다고 생각했다"
+    ],
+    "groupNumber": 38,
+    "groupTitle": "KHÔNG NGỜ · KHÔNG BIẾT"
+  },
+  {
+    "term": "-(으)ㄴ 나머지",
+    "meaning": "Vì/do quá… mà",
+    "explanation": "Vì/do quá… mà. Thường gần ‘-(으)ㄴ 탓에’, ‘-(으)ㄴ 통에’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄴ 탓에",
+      "-(으)ㄴ 통에"
+    ],
+    "groupNumber": 39,
+    "groupTitle": "QUÁ · HẬU QUẢ"
+  },
+  {
+    "term": "-기 십상이다",
+    "meaning": "Rất dễ xảy ra",
+    "explanation": "Rất dễ xảy ra. Thường gần ‘-기 쉽다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-기 쉽다"
+    ],
+    "groupNumber": 40,
+    "groupTitle": "RẤT DỄ XẢY RA"
+  },
+  {
+    "term": "-다시피",
+    "meaning": "Gần như, giống như",
+    "explanation": "Gần như, giống như. Thường gần ‘-는 바와 같이’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는 바와 같이"
+    ],
+    "groupNumber": 41,
+    "groupTitle": "GẦN NHƯ · GIỐNG NHƯ"
+  },
+  {
+    "term": "-곤 하다",
+    "meaning": "Thường, thường xuyên",
+    "explanation": "Thường, thường xuyên. Thường gần ‘-기 일쑤이다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-기 일쑤이다"
+    ],
+    "groupNumber": 42,
+    "groupTitle": "THÓI QUEN · THƯỜNG"
+  },
+  {
+    "term": "-(으)ㄹ 게 뻔하다",
+    "meaning": "Chắc chắn là",
+    "explanation": "Chắc chắn là. Thường gần ‘-(으)ㄹ 게 틀림없다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 게 틀림없다"
+    ],
+    "groupNumber": 43,
+    "groupTitle": "CHẮC CHẮN LÀ"
+  },
+  {
+    "term": "-는 김에",
+    "meaning": "Nhân tiện, tiện thể",
+    "explanation": "Nhân tiện, tiện thể. Thường gần ‘-(으)ㄹ 겸’, ‘-는 길에’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 겸",
+      "-는 길에"
+    ],
+    "groupNumber": 44,
+    "groupTitle": "NHÂN TIỆN"
+  },
+  {
+    "term": "-는 중에",
+    "meaning": "Trong khi, trong lúc",
+    "explanation": "Trong khi, trong lúc. Thường gần ‘-는 가운데’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-는 가운데"
+    ],
+    "groupNumber": 45,
+    "groupTitle": "TRONG KHI · TRONG LÚC"
+  },
+  {
+    "term": "-다가 보면",
+    "meaning": "Cứ làm liên tục thì sẽ…",
+    "explanation": "Cứ làm liên tục thì sẽ…. Thường gần ‘-노라면’, ‘-느라면’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-노라면",
+      "-느라면"
+    ],
+    "groupNumber": 46,
+    "groupTitle": "CỨ LÀM LIÊN TỤC"
+  },
+  {
+    "term": "-(으)ㄹ 바에야",
+    "meaning": "Thà rằng…",
+    "explanation": "Thà rằng…. Thường gần ‘-느니 (차라리)’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-느니 (차라리)"
+    ],
+    "groupNumber": 47,
+    "groupTitle": "THÀ RẰNG"
+  },
+  {
+    "term": "-(으)ㄴ 후에",
+    "meaning": "Sau khi V1 thì V2",
+    "explanation": "Sau khi V1 thì V2. Thường gần ‘-고사야’, ‘-고야’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-고사야",
+      "-고야"
+    ],
+    "groupNumber": 48,
+    "groupTitle": "SAU KHI · THÌ"
+  },
+  {
+    "term": "-(으)ㄹ 나위가 없다",
+    "meaning": "Không cần phải…",
+    "explanation": "Không cần phải…. Thường gần ‘-(으)ㄹ 필요가 없다’ và các mẫu cùng nhóm.",
+    "synonyms": [
+      "-(으)ㄹ 필요가 없다"
+    ],
+    "groupNumber": 49,
+    "groupTitle": "KHÔNG CẦN PHẢI"
+  }
+]

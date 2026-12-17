@@ -1,0 +1,783 @@
+{
+  "questions": [
+    {
+      "num": 1,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q1.png",
+      "context": null,
+      "group": {
+        "title": "[1~2] 다음을 듣고 가장 알맞은 그림 또는 그래프를 고르십시오. (2점)"
+      }
+    },
+    {
+      "num": 2,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q2.png",
+      "context": null
+    },
+    {
+      "num": 3,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q3.png",
+      "context": null
+    },
+    {
+      "num": 4,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q4.png",
+      "context": null,
+      "group": {
+        "title": "[4~8] 다음을 듣고  이어질 주 있는 말로 가장 알맞은 것을 고르십시오 . (2점)"
+      }
+    },
+    {
+      "num": 5,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q5.png",
+      "context": null
+    },
+    {
+      "num": 6,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q6.png",
+      "context": null
+    },
+    {
+      "num": 7,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q7.png",
+      "context": null
+    },
+    {
+      "num": 8,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q8.png",
+      "context": null
+    },
+    {
+      "num": 9,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q9.png",
+      "context": null,
+      "group": {
+        "title": "[9~12] 다음을 듣고 여자가 이어서 할 행동으로 가장 알맞은 것을고르십시오 .  (각 2점)"
+      }
+    },
+    {
+      "num": 10,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q10.png",
+      "context": null
+    },
+    {
+      "num": 11,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q11.png",
+      "context": null
+    },
+    {
+      "num": 12,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q12.png",
+      "context": null
+    },
+    {
+      "num": 13,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q13.png",
+      "context": null,
+      "group": {
+        "title": "[13~16] 다음을 듣고 들은 내용과 같은 것을 고르십시오. (각 2점)"
+      }
+    },
+    {
+      "num": 14,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q14.png",
+      "context": null
+    },
+    {
+      "num": 15,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q15.png",
+      "context": null
+    },
+    {
+      "num": 16,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q16.png",
+      "context": null
+    },
+    {
+      "num": 17,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q17.png",
+      "context": null,
+      "group": {
+        "title": "[17~20] 다음을 듣고 남자의  중심 생각으로 가장 알맞은  것을 고르십시오 . (2점)"
+      }
+    },
+    {
+      "num": 18,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q18.png",
+      "context": null
+    },
+    {
+      "num": 19,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q19.png",
+      "context": null
+    },
+    {
+      "num": 20,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q20.png",
+      "context": null
+    },
+    {
+      "num": 21,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q21.png",
+      "context": null,
+      "group": {
+        "title": "[21~22] 다음을 듣고 물음에 답하십시오. (각 2점)"
+      }
+    },
+    {
+      "num": 22,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q22.png",
+      "context": null
+    },
+    {
+      "num": 23,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q23.png",
+      "context": null,
+      "group": {
+        "title": "[23~24] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      }
+    },
+    {
+      "num": 24,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q24.png",
+      "context": null
+    },
+    {
+      "num": 25,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q25.png",
+      "context": null
+    },
+    {
+      "num": 26,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q26.png",
+      "context": null
+    },
+    {
+      "num": 27,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q27.png",
+      "context": null
+    },
+    {
+      "num": 28,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q28.png",
+      "context": null
+    },
+    {
+      "num": 29,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q29.png",
+      "context": null
+    },
+    {
+      "num": 30,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q30.png",
+      "context": null
+    },
+    {
+      "num": 31,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q31.png",
+      "context": null
+    },
+    {
+      "num": 32,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q32.png",
+      "context": null
+    },
+    {
+      "num": 33,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q33.png",
+      "context": null
+    },
+    {
+      "num": 34,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q34.png",
+      "context": null
+    },
+    {
+      "num": 35,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q35.png",
+      "context": null,
+      "group": {
+        "title": "[35~38] 다음을 읽고 글의 내용과 같은 것을 고르십시오. (각 2점)"
+      }
+    },
+    {
+      "num": 36,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q36.png",
+      "context": null
+    },
+    {
+      "num": 37,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q37.png",
+      "context": null
+    },
+    {
+      "num": 38,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q38.png",
+      "context": null
+    },
+    {
+      "num": 39,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q39.png",
+      "context": null
+    },
+    {
+      "num": 40,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q40.png",
+      "context": null
+    },
+    {
+      "num": 41,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q41.png",
+      "context": null
+    },
+    {
+      "num": 42,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q42.png",
+      "context": null
+    },
+    {
+      "num": 43,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q43.png",
+      "context": null
+    },
+    {
+      "num": 44,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q44.png",
+      "context": null
+    },
+    {
+      "num": 45,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q45.png",
+      "context": null
+    },
+    {
+      "num": 46,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q46.png",
+      "context": null
+    },
+    {
+      "num": 47,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q47.png",
+      "context": null
+    },
+    {
+      "num": 48,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q48.png",
+      "context": null,
+      "group": {
+        "title": "[48~50] [48~50] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      }
+    },
+    {
+      "num": 49,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q49.png",
+      "context": null
+    },
+    {
+      "num": 50,
+      "question": "다음을 듣고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "image": "/exams/6/listening/q50.png",
+      "context": null
+    }
+  ],
+  "answers": {
+    "1": 3,
+    "2": 4,
+    "3": 3,
+    "4": 4,
+    "5": 2,
+    "6": 3,
+    "7": 4,
+    "8": 2,
+    "9": 1,
+    "10": 1,
+    "11": 3,
+    "12": 2,
+    "13": 3,
+    "14": 4,
+    "15": 2,
+    "16": 4,
+    "17": 3,
+    "18": 1,
+    "19": 2,
+    "20": 3,
+    "21": 3,
+    "22": 4,
+    "23": 4,
+    "24": 1,
+    "25": 2,
+    "26": 4,
+    "27": 4,
+    "28": 2,
+    "29": 3,
+    "30": 4,
+    "31": 3,
+    "32": 1,
+    "33": 3,
+    "34": 4,
+    "35": 2,
+    "36": 4,
+    "37": 3,
+    "38": 1,
+    "39": 2,
+    "40": 4,
+    "41": 3,
+    "42": 2,
+    "43": 3,
+    "44": 2,
+    "45": 4,
+    "46": 1,
+    "47": 3,
+    "48": 2,
+    "49": 4,
+    "50": 3
+  }
+}

@@ -1,0 +1,36 @@
+.ibt-official-page {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  width: 100vw;
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.ibt-official-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: #fafafa;
+}
+
+body:has(.ibt-official-page) {
+  overflow: hidden;
+}
+
+body:has(.ibt-official-page) .skip-link,
+body:has(.ibt-official-page) .install-dialog,
+body:has(.ibt-official-page) .login-nudge,
+body:has(.ibt-official-page) .driver-overlay,
+body:has(.ibt-official-page) .driver-popover,
+body:has(.ibt-official-page) .support-center-trigger,
+body:has(.ibt-official-page) .support-center-panel {
+  display: none !important;
+}
+
+body:has(.ibt-official-page) .install-dialog::backdrop {
+  display: none;
+}

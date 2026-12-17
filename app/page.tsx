@@ -1,103 +1,53 @@
 import Image from "next/image";
+import Link from "next/link";
+import type { Metadata } from "next";
+import { ArrowRight, BarChart3, BookOpen, Headphones, Layers3, Menu, PlayCircle, Target, UsersRound } from "lucide-react";
+import { BrandFooter } from "./catalog-shell";
+
+export const metadata: Metadata = {
+  title: "Tiếng Hàn Thu Huế — Mở cánh cửa đến Hàn Quốc",
+  description: "Học tiếng Hàn từ nền tảng, luyện thi TOPIK và ứng dụng vào giao tiếp thực tế.",
+};
+
+const reasons = [
+  { title: "Phương pháp dễ hiểu", text: "Học từ gốc, nắm chắc kiến thức.", icon: Target },
+  { title: "Lộ trình cá nhân", text: "Phù hợp từng trình độ và mục tiêu TOPIK.", icon: Layers3 },
+  { title: "Luyện đề sát thực", text: "Đề bám sát cấu trúc thi mới nhất.", icon: BarChart3 },
+  { title: "Đồng hành liên tục", text: "Hỗ trợ, giải đáp và định hướng kịp thời.", icon: Headphones },
+];
 
 export default function Home() {
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
-        />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
+    <main className="thu-hue-landing landing-reference">
+      <header className="landing-reference-nav">
+        <Link className="landing-reference-brand" href="/" aria-label="Tiếng Hàn Thu Huế - Trang chủ">
+          <Image src="/brand/tienghancohue-logo.jpg" alt="Tiếng Hàn Thu Huế" width={58} height={58} priority />
+          <span>TIẾNG HÀN<br /><b>THU HUẾ</b></span>
+        </Link>
+        <nav aria-label="Điều hướng trang"><a href="#phuong-phap">Phương pháp</a><a href="#lo-trinh">Lộ trình</a><a href="#hoc-lieu">Học liệu</a><a href="#lien-he">Liên hệ</a></nav>
+        <Link className="landing-reference-cta" href="/topik/levels">Thử luyện TOPIK <span>↗</span></Link>
+        <details className="landing-reference-menu"><summary aria-label="Mở menu"><Menu /></summary><div><a href="#phuong-phap">Phương pháp</a><a href="#lo-trinh">Lộ trình</a><a href="#lien-he">Liên hệ</a><Link href="/topik/levels">Thử luyện TOPIK</Link></div></details>
+      </header>
 
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+      <section className="landing-reference-hero">
+        <div className="landing-reference-hero-copy">
+          <p className="landing-reference-kicker">HỌC TỪ GỐC · TIẾN BỘ TỪNG NGÀY</p>
+          <h1>Mở cánh cửa<br /><em>đến Hàn Quốc.</em></h1>
+          <p className="landing-reference-lead">Tiếng Hàn Thu Huế đồng hành cùng bạn từ chữ cái đầu tiên đến mục tiêu TOPIK — bằng lộ trình rõ ràng, gần gũi và có người hướng dẫn.</p>
+          <div className="landing-reference-actions"><Link className="landing-reference-primary" href="/topik/levels">Bắt đầu luyện thi <ArrowRight /></Link><a className="landing-reference-secondary" href="#phuong-phap"><PlayCircle /> Khám phá phương pháp</a></div>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
-    </div>
+        <div className="landing-reference-hero-art"><Image src="/brand/thu-hue-landing-hero.png" alt="Cung điện Hàn Quốc và hoa anh đào" width={1000} height={620} priority /></div>
+      </section>
+
+      <section className="landing-reference-benefits" aria-label="Điểm nổi bật"><span><BookOpen /> <b>Lộ trình<br />rõ ràng</b></span><i /><span><UsersRound /> <b>Giảng viên<br />kinh nghiệm</b></span><i /><span><BarChart3 /> <b>Hiệu quả<br />thực tế</b></span></section>
+
+      <section className="landing-reference-reasons" id="phuong-phap"><div className="landing-reference-section-title"><p>VÌ SAO CHỌN</p><h2>Tiếng Hàn Thu Huế?</h2></div><div className="landing-reference-reason-grid">{reasons.map(({ title, text, icon: Icon }) => <article key={title}><span className="landing-reference-reason-icon"><Icon /></span><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></section>
+
+      <section className="landing-reference-path" id="lo-trinh"><div><h2>Không cần đi nhanh.<br />Chỉ cần đi <em>đúng.</em></h2><p>Mỗi buổi học là một bước nhỏ có chủ đích, giúp bạn tiến gần hơn đến mục tiêu.</p><Link href="/topik/levels">Xem trải nghiệm học <ArrowRight /></Link></div><Image src="/brand/topik-hero.png" alt="Sách và bàn học tiếng Hàn" width={800} height={480} /></section>
+
+      <section className="landing-reference-contact" id="lien-he"><div><p>Sẵn sàng bắt đầu?</p><h2>Học tiếng Hàn,<br /><em>học cùng nhau.</em></h2><a href="tel:0774209999">☎ &nbsp;Liên hệ trực tiếp cô Huế · 0774 209 999</a></div><Image src="/brand/thu-hue-landing-hero.png" alt="Seoul Tower giữa hoa anh đào" width={700} height={430} /></section>
+
+      <BrandFooter id="hoc-lieu" />
+    </main>
   );
 }

@@ -1,0 +1,130 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // ===============================================================
+    // Assumed Data Model
+    // ===============================================================
+    //
+    // Collection: users/{userId}/attempts/{attemptId}
+    // Document ID: client-generated attempt id
+    // Fields:
+    //   - id: string (required, matches document ID)
+    //   - examId: string (required)
+    //   - level: string (required, "TOPIK I" | "TOPIK II")
+    //   - section: string (required, "듣기" | "읽기")
+    //   - score: number (required, 0-100)
+    //   - correct: number (required, >= 0)
+    //   - wrong: number (required, >= 0)
+    //   - unanswered: number (required, >= 0)
+    //   - at: number (required, unix milliseconds)
+    //
+    // Collection: users/{userId}/rememberedTerms/{eventId}
+    // Document ID: client-generated event id
+    // Fields:
+    //   - id: string (required, matches document ID)
+    //   - term: string (required)
+    //   - scope: string (required, "flashcards-vocabulary" | "flashcards-grammar")
+    //   - at: number (required, unix milliseconds)
+    //
+    // Collection: supportMessages/{messageId}
+    // Document ID: Firestore auto-id
+    // Fields:
+    //   - uid: string (required, authenticated author)
+    //   - email: string (required, <= 320)
+    //   - displayName: string (required, <= 120)
+    //   - category: string (required, "support" | "bug" | "suggestion")
+    //   - message: string (required, 10-2000)
+    //   - pagePath: string (required, <= 500)
+    //   - status: string (required, "new" on create; admin may set "reviewed")
+    //   - createdAt: timestamp (required)
+    // Admin access is a verified hardcoded email, not a self-assigned role.
+    //
+    // ===============================================================
+
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isAuthenticated()
+        && request.auth.token.email_verified == true
+        && request.auth.token.email == 'vokhanhlinhdeveloper@gmail.com';
+    }
+
+    function isValidAttempt(data) {
+      return data.keys().hasOnly(['id', 'examId', 'level', 'section', 'score', 'correct', 'wrong', 'unanswered', 'at'])
+        && data.id is string && data.id.size() > 0 && data.id.size() <= 80
+        && data.examId is string && data.examId.size() > 0 && data.examId.size() <= 16
+        && data.level in ['TOPIK I', 'TOPIK II']
+        && data.section in ['듣기', '읽기']
+        && data.score is number && data.score >= 0 && data.score <= 100
+        && data.correct is number && data.correct >= 0 && data.correct <= 100
+        && data.wrong is number && data.wrong >= 0 && data.wrong <= 100
+        && data.unanswered is number && data.unanswered >= 0 && data.unanswered <= 100
+        && data.at is number && data.at > 0;
+    }
+
+    match /users/{userId}/attempts/{attemptId} {
+      allow read: if isOwner(userId);
+      allow create, update: if isOwner(userId)
+        && isValidAttempt(request.resource.data)
+        && request.resource.data.id == attemptId;
+      allow delete: if false;
+    }
+
+    // Collection: users/{userId}/rememberedTerms/{eventId}
+    // Document ID: client-generated event id
+    // Fields:
+    //   - id: string (required, matches document ID)
+    //   - term: string (required, remembered vocabulary or grammar)
+    //   - scope: string (required, "flashcards-vocabulary" | "flashcards-grammar")
+    //   - at: number (required, unix milliseconds)
+    // Append-only so later statistics can count every remembered event.
+
+    function isValidRememberedTerm(data) {
+      return data.keys().hasOnly(['id', 'term', 'scope', 'at'])
+        && data.id is string && data.id.size() > 0 && data.id.size() <= 80
+        && data.term is string && data.term.size() > 0 && data.term.size() <= 80
+        && data.scope in ['flashcards-vocabulary', 'flashcards-grammar']
+        && data.at is number && data.at > 0;
+    }
+
+    match /users/{userId}/rememberedTerms/{eventId} {
+      allow read: if isOwner(userId);
+      allow create: if isOwner(userId)
+        && isValidRememberedTerm(request.resource.data)
+        && request.resource.data.id == eventId;
+      allow update, delete: if false;
+    }
+
+    function isValidSupportMessage(data) {
+      return data.keys().hasOnly(['uid', 'email', 'displayName', 'category', 'message', 'pagePath', 'status', 'createdAt'])
+        && data.uid is string && data.uid == request.auth.uid
+        && data.email is string && data.email.size() <= 320
+        && data.displayName is string && data.displayName.size() <= 120
+        && data.category in ['support', 'bug', 'suggestion']
+        && data.message is string && data.message.size() >= 10 && data.message.size() <= 2000
+        && data.pagePath is string && data.pagePath.size() <= 500
+        && data.status == 'new'
+        && data.createdAt is timestamp;
+    }
+
+    function isValidSupportStatusUpdate() {
+      return request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status'])
+        && request.resource.data.status in ['new', 'reviewed'];
+    }
+
+    match /supportMessages/{messageId} {
+      allow create: if isAuthenticated()
+        && isValidSupportMessage(request.resource.data);
+      allow read: if isAdmin();
+      allow update: if isAdmin()
+        && isValidSupportStatusUpdate();
+      allow delete: if false;
+    }
+  }
+}

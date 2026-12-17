@@ -1,0 +1,804 @@
+{
+  "questions": [
+    {
+      "num": 1,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q1.png"
+    },
+    {
+      "num": 2,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q2.png"
+    },
+    {
+      "num": 3,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[3~4] (___)밑줄 친 부분과 의미가 가장 비슷한 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q3.png"
+    },
+    {
+      "num": 4,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q4.png"
+    },
+    {
+      "num": 5,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[5~8] 다음은 무엇에 대한 글인지 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q5.png"
+    },
+    {
+      "num": 6,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q6.png"
+    },
+    {
+      "num": 7,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q7.png"
+    },
+    {
+      "num": 8,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q8.png"
+    },
+    {
+      "num": 9,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[9~12] 다음 글 또는 그래프의 내용과 같은 것을 고르십시오. (각 2점) (각 2점)"
+      },
+      "image": "/exams/2/reading/q9.png"
+    },
+    {
+      "num": 10,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q10.png"
+    },
+    {
+      "num": 11,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q11.png"
+    },
+    {
+      "num": 12,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q12.png"
+    },
+    {
+      "num": 13,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[13~15] 다음을 순서에 맞게 배열한 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q13.png"
+    },
+    {
+      "num": 14,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q14.png"
+    },
+    {
+      "num": 15,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q15.png"
+    },
+    {
+      "num": 16,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[16~18] (___)에 들어갈 말로 가장 알맞은 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q16.png"
+    },
+    {
+      "num": 17,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q17.png"
+    },
+    {
+      "num": 18,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q18.png"
+    },
+    {
+      "num": 19,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[19~20] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q19.png"
+    },
+    {
+      "num": 20,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q20.png"
+    },
+    {
+      "num": 21,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[21~22] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q21.png"
+    },
+    {
+      "num": 22,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q22.png"
+    },
+    {
+      "num": 23,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[23~24] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q23.png"
+    },
+    {
+      "num": 24,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q24.png"
+    },
+    {
+      "num": 25,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[25~27] 다음 신문 기사의 제목을 가장 잘 설명한 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q25.png"
+    },
+    {
+      "num": 26,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q26.png"
+    },
+    {
+      "num": 27,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q27.png"
+    },
+    {
+      "num": 28,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[28~31] (___)에 들어갈 말로 가장 알맞은 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q28.png"
+    },
+    {
+      "num": 29,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q29.png"
+    },
+    {
+      "num": 30,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q30.png"
+    },
+    {
+      "num": 31,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q31.png"
+    },
+    {
+      "num": 32,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q32.png"
+    },
+    {
+      "num": 33,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q33.png"
+    },
+    {
+      "num": 34,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q34.png"
+    },
+    {
+      "num": 35,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[35~38] 다음을 읽고 글의 주제로 가장 알맞은 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q35.png"
+    },
+    {
+      "num": 36,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q36.png"
+    },
+    {
+      "num": 37,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q37.png"
+    },
+    {
+      "num": 38,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q38.png"
+    },
+    {
+      "num": 39,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[39~41] 주어진 문장이 들어갈 곳으로 가장 알맞은 것을 고르십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q39.png"
+    },
+    {
+      "num": 40,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q40.png"
+    },
+    {
+      "num": 41,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q41.png"
+    },
+    {
+      "num": 42,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[42~43] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q42.png"
+    },
+    {
+      "num": 43,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q43.png"
+    },
+    {
+      "num": 44,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "밑줄 친 부분에 나타난 '부모님'의 심정으로 가장 알맞은 것을 고르십시오."
+      },
+      "image": "/exams/2/reading/q44.png"
+    },
+    {
+      "num": 45,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q45.png"
+    },
+    {
+      "num": 46,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[46~47] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q46.png"
+    },
+    {
+      "num": 47,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q47.png"
+    },
+    {
+      "num": 48,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "group": {
+        "title": "[48~50] [48~50] 다음을 읽고 물음에 답하십시오. (각 2점)"
+      },
+      "image": "/exams/2/reading/q48.png"
+    },
+    {
+      "num": 49,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q49.png"
+    },
+    {
+      "num": 50,
+      "question": "다음을 읽고 알맞은 것을 고르십시오.",
+      "points": 2,
+      "options": [
+        "①",
+        "②",
+        "③",
+        "④"
+      ],
+      "type": "image",
+      "context": null,
+      "image": "/exams/2/reading/q50.png"
+    }
+  ],
+  "answers": {
+    "1": 3,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 3,
+    "6": 3,
+    "7": 1,
+    "8": 3,
+    "9": 2,
+    "10": 3,
+    "11": 2,
+    "12": 4,
+    "13": 3,
+    "14": 1,
+    "15": 2,
+    "16": 1,
+    "17": 2,
+    "18": 2,
+    "19": 1,
+    "20": 3,
+    "21": 2,
+    "22": 3,
+    "23": 4,
+    "24": 3,
+    "25": 4,
+    "26": 1,
+    "27": 3,
+    "28": 1,
+    "29": 4,
+    "30": 4,
+    "31": 2,
+    "32": 4,
+    "33": 4,
+    "34": 2,
+    "35": 4,
+    "36": 3,
+    "37": 1,
+    "38": 4,
+    "39": 3,
+    "40": 2,
+    "41": 2,
+    "42": 4,
+    "43": 1,
+    "44": 3,
+    "45": 2,
+    "46": 2,
+    "47": 2,
+    "48": 2,
+    "49": 3,
+    "50": 1
+  }
+}

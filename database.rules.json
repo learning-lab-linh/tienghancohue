@@ -1,0 +1,15 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "leaderboards": {
+      "$game": {
+        ".read": "auth != null && ($game === 'quiz' || $game === 'antonym' || $game === 'synonym' || $game === 'hanja' || $game === 'grammar-meaning' || $game === 'grammar-reverse' || $game === 'grammar-example' || $game === 'grammar-tip')",
+        "$uid": {
+          ".write": "auth != null && auth.uid === $uid && ($game === 'quiz' || $game === 'antonym' || $game === 'synonym' || $game === 'hanja' || $game === 'grammar-meaning' || $game === 'grammar-reverse' || $game === 'grammar-example' || $game === 'grammar-tip')",
+          ".validate": "newData.hasChildren(['uid', 'name', 'photoURL', 'score', 'at']) && newData.child('uid').val() === $uid && newData.child('name').isString() && newData.child('name').val().length > 0 && newData.child('name').val().length <= 80 && newData.child('photoURL').isString() && newData.child('photoURL').val().length <= 2048 && newData.child('score').isNumber() && newData.child('score').val() >= 1 && newData.child('score').val() <= 10000 && newData.child('at').isNumber() && newData.child('at').val() > 0 && (!data.exists() || newData.child('score').val() >= data.child('score').val())"
+        }
+      }
+    }
+  }
+}
